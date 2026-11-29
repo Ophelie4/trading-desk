@@ -65,9 +65,14 @@ def evaluate(cfg, market, plan, regime, eq, open_count, trades_today, pnl_today,
     if hostile:
         qty /= 2
         reasons.append(f"{regime} tape, so half size")
-    qty = math.floor(qty) if market == "stocks" else round(qty, 6)
-    if qty <= 0:
-        reject("stop is too wide for the account size")
+    if market == "stocks" and math.floor(qty) >= 1:
+        qty = math.floor(qty)
+    elif market == "stocks" and not r.get("fractional_stocks", True):
+        qty = 0
+    else:
+        qty = math.floor(qty * 1e6) / 1e6
+    if qty <= 0 or qty * plan["entry"] < 1:
+        reject("position would be under $1 — too small for the account size")
     if verdict == "reject":
         reasons = [x for x in reasons if not x.startswith(("size capped", "risk-off tape", "risk-on tape"))]
     elif reasons:

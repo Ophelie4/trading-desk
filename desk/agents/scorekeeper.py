@@ -74,7 +74,7 @@ def _fill(ctx, p, price, qty, why, events):
 
 
 def _half(p):
-    if p["market"] == "stocks":
+    if p["market"] == "stocks" and float(p["qty"]).is_integer():
         h = math.floor(p["qty"] / 2)
         return h if h > 0 else p["qty"]
     return round(p["qty"] / 2, 6)

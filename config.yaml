@@ -1,0 +1,82 @@
+# ─────────────────────────────────────────────────────────────
+#  Trading desk settings. Edit this file to change how the desk works.
+#  Everything here is PAPER trading: the desk makes calls and keeps score,
+#  it never places real orders.
+# ─────────────────────────────────────────────────────────────
+
+desk:
+  name: "The Desk"
+  paper_account: 10000        # starting paper money in USD
+  markets: [stocks, crypto]   # remove one to run only the other
+
+# The seats in the group chat. "speaks: false" mutes a seat in Discord
+# (it still does its job in the background).
+agents:
+  scanner:     { name: "📡 Scanner",     speaks: true }
+  macro:       { name: "🌍 Macro",       speaks: true }
+  news:        { name: "📰 News",        speaks: true }
+  chart:       { name: "📈 Chart",       speaks: true }
+  levels:      { name: "🎯 Levels",      speaks: true }
+  risk:        { name: "🛡️ Risk",        speaks: true }
+  sceptic:     { name: "🤨 Sceptic",     speaks: true }
+  scorekeeper: { name: "📒 Scorekeeper", speaks: true }
+  broker:      { name: "🏦 Execution",   speaks: true }
+
+stocks:
+  # Always scanned. Yahoo's "most active / gainers / losers" lists are added on top.
+  watchlist: [SPY, QQQ, IWM, AAPL, MSFT, NVDA, AMD, TSLA, META, AMZN, GOOGL, NFLX,
+              AVGO, MU, INTC, ARM, SMCI, PLTR, CRWD, SHOP, UBER, COIN, MSTR, HOOD,
+              SOFI, MARA, RIOT, RIVN, BA, JPM, XOM, LLY]
+  screeners: [most_actives, day_gainers, day_losers]
+  min_price: 3                       # ignore penny stocks
+  min_avg_dollar_volume: 20000000    # ignore thinly traded names ($/day)
+  no_new_entries_after: "15:30"      # ET — no fresh day trades late in the session
+  flatten_at: "15:55"                # ET — paper stock trades are closed before the bell
+
+crypto:
+  watchlist: [BTC-USD, ETH-USD, SOL-USD, XRP-USD, DOGE-USD, ADA-USD, AVAX-USD,
+              LINK-USD, LTC-USD, BNB-USD, BCH-USD, DOT-USD]
+  names: { BTC: Bitcoin, ETH: Ethereum, SOL: Solana, XRP: XRP, DOGE: Dogecoin,
+           ADA: Cardano, AVAX: Avalanche, LINK: Chainlink, LTC: Litecoin,
+           BNB: BNB, BCH: Bitcoin Cash, DOT: Polkadot }
+  min_avg_dollar_volume: 50000000    # 24h $ volume
+  max_hold_hours: 12                 # paper crypto trades are closed after this
+
+scanner:
+  rvol_threshold: 2.0        # today's volume vs normal for this time of day
+  spike_threshold: 3.0       # last 15 minutes vs normal 15 minutes
+  min_move_pct: 1.0          # price must also have moved this much (stocks: vs yesterday, crypto: 24h)
+  max_candidates: 3          # most tickers sent to the desk per run (controls AI cost)
+  reanalyze_after_minutes: 60
+  quiet_heartbeat_minutes: 120   # "still alive" message when nothing is happening
+
+risk:
+  risk_per_trade_pct: 1.0    # max paper loss per trade, % of account
+  max_position_pct: 25       # max size of one position, % of account
+  max_open_positions: 3
+  max_trades_per_day: 6
+  daily_loss_limit_pct: 3    # desk stops taking trades for the day after this loss
+  min_reward_risk: 1.5
+  allow_shorts: false        # long-only by default; set true to let the desk call shorts
+  wait_minutes: 60           # how long a WAIT call stays on the re-check list
+  pending_entry_minutes: 60  # limit entries not filled by then are cancelled
+
+# Where BUY calls get sent. Start with "paper" (Alpaca's fake-money account).
+#   off   → the desk only keeps its own score
+#   paper → orders go to your Alpaca PAPER account (needs ALPACA_KEY_ID + ALPACA_SECRET_KEY secrets)
+#   live  → orders go to your Alpaca LIVE account with REAL money. Also requires the secret
+#           ALPACA_LIVE_CONFIRM = yes-real-money and your LIVE keys. Read the README first.
+broker:
+  mode: paper
+  max_order_value: 0   # hard cap per order in $ (0 = no extra cap). Set one before going live.
+
+ai:
+  enabled: true              # needs ANTHROPIC_API_KEY; without it the desk uses built-in rules
+  news_model: claude-haiku-5-5
+  macro_model: claude-haiku-5-5
+  sceptic_model: claude-sonnet-5-5
+  max_calls_per_run: 10
+
+discord:
+  ping_on_buy: true          # @everyone on BUY calls, so your phone buzzes for those
+  avatar_style: bottts       # robot avatars from dicebear.com; set to "" for Discord defaults

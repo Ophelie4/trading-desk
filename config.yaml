@@ -6,7 +6,7 @@
 
 desk:
   name: "The Desk"
-  paper_account: 10000        # starting paper money in USD
+  paper_account: 100          # starting money in USD (the Alpaca balance is used once connected)
   markets: [stocks, crypto]   # remove one to run only the other
 
 # The seats in the group chat. "speaks: false" mutes a seat in Discord
@@ -60,6 +60,7 @@ risk:
   allow_shorts: false        # long-only by default; set true to let the desk call shorts
   wait_minutes: 60           # how long a WAIT call stays on the re-check list
   pending_entry_minutes: 60  # limit entries not filled by then are cancelled
+  fractional_stocks: true    # buy partial shares when the account is too small for 1 share
 
 # Where BUY calls get sent. Start with "paper" (Alpaca's fake-money account).
 #   off   → the desk only keeps its own score

@@ -293,14 +293,14 @@ def test_stock_buy_becomes_two_brackets_and_t1_moves_stop(monkeypatch):
 
 def test_crypto_buy_gets_protective_stop_and_t1_sells_half(monkeypatch):
     b, fake = broker_for(monkeypatch=monkeypatch)
-    p = pos(symbol="SOL-USD", market="crypto", qty=0.00003, initial_qty=0.00003, id="SOL-1")
+    p = pos(symbol="SOL-USD", market="crypto", qty=0.3, initial_qty=0.3, id="SOL-1")
     b.place(p)
     entry, stop = fake.calls[0][2], fake.calls[1][2]
-    assert entry["symbol"] == "SOL/USD" and entry["qty"] == "0.00003" and entry["time_in_force"] == "gtc"
+    assert entry["symbol"] == "SOL/USD" and entry["qty"] == "0.3" and entry["time_in_force"] == "gtc"
     assert stop["type"] == "stop_limit" and stop["stop_price"] == "99"
     b.on_target1(p)
     sells = [c[2] for c in fake.calls if c[0] == "POST" and c[2]["side"] == "sell"]
-    assert sells[-2]["type"] == "market" and sells[-2]["qty"] == "0.000015"
+    assert sells[-2]["type"] == "market" and sells[-2]["qty"] == "0.15"
     assert sells[-1]["stop_price"] == "100"
 
 
@@ -314,3 +314,41 @@ def test_full_round_sends_buy_to_broker(monkeypatch):
     sent = [c for c in fake.calls if c[0] == "POST"]
     assert sent, "BUY calls should reach the broker"
     assert any(p.get("broker") for p in st["positions"])
+
+
+def test_hundred_dollar_account_buys_fractional_shares(monkeypatch):
+    p = levels.build("long", {**CH, "price": 180.0, "vwap": 179.6, "atr": 0.6, "swing_low": 179.4,
+                              "swing_high": 180.2, "day_high": 183.0, "day_low": 178.0})
+    r = ev(p, eq=100)
+    assert r["verdict"].startswith("approve") and 0 < r["qty"] < 1
+    assert r["position_value"] <= 25.0 + 1e-6 and r["dollar_risk"] <= 1.0 + 1e-6
+
+    b, fake = broker_for(monkeypatch=monkeypatch)
+    pos_ = pos(symbol="NVDA", qty=r["qty"], initial_qty=r["qty"], entry=p["entry"], stop=p["stop"],
+               t1=p["t1"], t2=p["t2"], id="NVDA-1")
+    b.place(pos_)
+    entry, stop = fake.calls[0][2], fake.calls[1][2]
+    assert "order_class" not in entry and entry["type"] == "market" and entry["time_in_force"] == "day"
+    assert float(entry["qty"]) == pytest.approx(r["qty"])
+    assert stop["type"] == "stop" and stop["side"] == "sell"
+    b.on_target1(pos_)
+    assert any(c[2] and c[2].get("type") == "market" and c[2]["side"] == "sell" for c in fake.calls)
+    b.close(pos_, "stopped out")  # desk-managed, so it must close it
+    assert fake.calls[-1][0] == "DELETE" and fake.calls[-1][1] == "/v2/positions/NVDA"
+
+
+def test_fractional_limit_waits_then_buys_at_market(monkeypatch):
+    b, fake = broker_for(monkeypatch=monkeypatch)
+    p = pos(symbol="AMD", qty=0.1, initial_qty=0.1, entry=150.0, stop=149.0, t1=151.5, t2=153.0,
+            status="pending", entry_type="limit", id="AMD-1")
+    b.place(p)
+    assert not [c for c in fake.calls if c[0] == "POST"]
+    b.on_filled(p)
+    posts = [c[2] for c in fake.calls if c[0] == "POST"]
+    assert posts[0]["type"] == "market" and posts[1]["type"] == "stop"
+
+
+def test_tiny_orders_under_one_dollar_are_skipped(monkeypatch):
+    b, fake = broker_for(monkeypatch=monkeypatch)
+    b.place(pos(qty=0.005, initial_qty=0.005, id="T-1"))
+    assert not fake.calls

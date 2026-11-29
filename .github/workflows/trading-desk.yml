@@ -1,0 +1,62 @@
+name: Trading desk
+
+on:
+  schedule:
+    # GitHub cron is in UTC. These cover US market hours in both EST and EDT.
+    - cron: "7,22,37,52 13-21 * * 1-5"   # every 15 min, weekdays ~8am–5pm ET (stocks + crypto)
+    - cron: "7 0-12,22,23 * * *"         # hourly overnight (crypto)
+    - cron: "7 13-21 * * 0,6"            # hourly weekend daytime (crypto)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "What to run"
+        type: choice
+        default: test-chat
+        options: [test-chat, dry-run, run]
+
+permissions:
+  contents: write   # lets the desk save its memory (state/desk_state.json) back to the repo
+
+concurrency:
+  group: trading-desk
+  cancel-in-progress: false
+
+jobs:
+  desk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run the desk
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          ALPACA_LIVE_CONFIRM: ${{ secrets.ALPACA_LIVE_CONFIRM }}
+          MODE: ${{ github.event.inputs.mode || 'run' }}
+        run: |
+          case "$MODE" in
+            test-chat) python -m desk test-chat ;;
+            dry-run)   python -m desk run --dry-run ;;
+            *)         python -m desk run ;;
+          esac
+
+      - name: Save desk memory
+        if: always() && (github.event.inputs.mode || 'run') == 'run'
+        run: |
+          git config user.name  "trading-desk-bot"
+          git config user.email "trading-desk-bot@users.noreply.github.com"
+          git add state/desk_state.json || exit 0
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "desk state $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          git pull --rebase --quiet
+          git push

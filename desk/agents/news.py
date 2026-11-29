@@ -71,6 +71,6 @@ def _post(ctx, c, res):
     for h in res["headlines"]:
         src = f" — {h['source']}" if h.get("source") else ""
         age = f", {minutes_ago(h['published'], ctx.now)}" if h.get("published") else ""
-        link = f" <{h['link']}>" if h.get("link") else ""
+        link = f" · [read](<{h['link']}>)" if h.get("link") else ""
         lines.append(f"› {h['title']}{src}{age}{link}")
     ctx.chat.post(AGENT, "\n".join(lines))

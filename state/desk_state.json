@@ -1,0 +1,32 @@
+{
+ "positions": [],
+ "wait_list": {
+  "BCH-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $208.89",
+   "until": "2026-11-29T03:55:18+00:00"
+  }
+ },
+ "last_analyzed": {
+  "BCH-USD": {
+   "at": "2026-11-29T01:55:18+00:00",
+   "rvol": 2.034451374318589
+  }
+ },
+ "calls": [
+  {
+   "at": "2026-11-29T01:55:18+00:00",
+   "symbol": "BCH-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 212.2899932861328,
+   "side": "long"
+  }
+ ],
+ "realized_total": 0.0,
+ "flags": {
+  "crypto_regime": "neutral",
+  "last_post_at": "2026-11-29T01:55:18+00:00"
+ }
+}

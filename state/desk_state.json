@@ -1,6 +1,19 @@
 {
  "positions": [],
- "wait_list": {},
+ "wait_list": {
+  "LSCC": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "pullback toward $147.83",
+   "until": "2026-12-03T16:48:26+00:00"
+  },
+  "FFIV": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "pullback toward $380.03",
+   "until": "2026-12-03T16:48:26+00:00"
+  }
+ },
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-11-29T21:16:16+00:00",
@@ -23,8 +36,8 @@
    "rvol": 2.111173616047971
   },
   "BTC-USD": {
-   "at": "2026-12-03T11:21:49+00:00",
-   "rvol": 6.948435505869592
+   "at": "2026-12-03T15:48:26+00:00",
+   "rvol": 17.141111695778843
   },
   "ETH-USD": {
    "at": "2026-12-02T08:50:24+00:00",
@@ -43,12 +56,28 @@
    "rvol": 17.954477528539332
   },
   "LTC-USD": {
-   "at": "2026-12-02T08:50:24+00:00",
-   "rvol": 8.830879708134217
+   "at": "2026-12-03T15:48:26+00:00",
+   "rvol": 17.417651366704273
   },
   "BNB-USD": {
    "at": "2026-12-03T11:21:49+00:00",
    "rvol": 9.989440659442236
+  },
+  "VSXY": {
+   "at": "2026-12-03T15:48:26+00:00",
+   "rvol": 21.816328414876825
+  },
+  "LSCC": {
+   "at": "2026-12-03T15:48:26+00:00",
+   "rvol": 9.437780930976688
+  },
+  "FFIV": {
+   "at": "2026-12-03T15:48:26+00:00",
+   "rvol": 12.854137745912444
+  },
+  "DOT-USD": {
+   "at": "2026-12-03T15:48:26+00:00",
+   "rvol": 28.93563750170091
   }
  },
  "calls": [
@@ -275,15 +304,63 @@
    "verdict": "SKIP",
    "price": 52817.33984375,
    "side": "short"
+  },
+  {
+   "at": "2026-12-03T15:48:26+00:00",
+   "symbol": "VSXY",
+   "market": "stocks",
+   "verdict": "SKIP",
+   "price": 72.80000305175781,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-03T15:48:26+00:00",
+   "symbol": "LSCC",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 153.1999969482422,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-03T15:48:26+00:00",
+   "symbol": "FFIV",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 386.125,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-03T15:48:26+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 54361.37109375,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-03T15:48:26+00:00",
+   "symbol": "DOT-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 0.6575999855995178,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-03T15:48:26+00:00",
+   "symbol": "LTC-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 40.33700180053711,
+   "side": "short"
   }
  ],
  "realized_total": 0.0,
  "flags": {
   "crypto_regime": "risk-off",
-  "last_post_at": "2026-12-03T11:21:49+00:00",
+  "last_post_at": "2026-12-03T15:48:26+00:00",
   "recap": "2026-11-29",
   "last_recap_at": "2026-11-29T21:16:16+00:00",
-  "open_bell": "2026-11-30",
+  "open_bell": "2026-12-03",
   "stocks_regime": "neutral"
  }
 }

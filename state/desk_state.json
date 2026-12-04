@@ -1,19 +1,6 @@
 {
  "positions": [],
- "wait_list": {
-  "LSCC": {
-   "market": "stocks",
-   "side": "long",
-   "wait_for": "pullback toward $147.83",
-   "until": "2026-12-03T16:48:26+00:00"
-  },
-  "FFIV": {
-   "market": "stocks",
-   "side": "long",
-   "wait_for": "pullback toward $380.03",
-   "until": "2026-12-03T16:48:26+00:00"
-  }
- },
+ "wait_list": {},
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-11-29T21:16:16+00:00",
@@ -36,12 +23,12 @@
    "rvol": 2.111173616047971
   },
   "BTC-USD": {
-   "at": "2026-12-03T15:48:26+00:00",
-   "rvol": 17.141111695778843
+   "at": "2026-12-04T07:48:49+00:00",
+   "rvol": 6.023538535965032
   },
   "ETH-USD": {
-   "at": "2026-12-02T08:50:24+00:00",
-   "rvol": 2.2035300350923546
+   "at": "2026-12-04T07:48:49+00:00",
+   "rvol": 4.921242684044435
   },
   "LIND": {
    "at": "2026-11-30T15:13:54+00:00",
@@ -76,8 +63,8 @@
    "rvol": 12.854137745912444
   },
   "DOT-USD": {
-   "at": "2026-12-03T15:48:26+00:00",
-   "rvol": 28.93563750170091
+   "at": "2026-12-04T07:48:49+00:00",
+   "rvol": 3.723819683249437
   }
  },
  "calls": [
@@ -352,12 +339,36 @@
    "verdict": "SKIP",
    "price": 40.33700180053711,
    "side": "short"
+  },
+  {
+   "at": "2026-12-04T07:48:49+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 50960.41015625,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-04T07:48:49+00:00",
+   "symbol": "DOT-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 0.6031000018119812,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-04T07:48:49+00:00",
+   "symbol": "ETH-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 1547.0999755859375,
+   "side": "short"
   }
  ],
  "realized_total": 0.0,
  "flags": {
   "crypto_regime": "risk-off",
-  "last_post_at": "2026-12-03T15:48:26+00:00",
+  "last_post_at": "2026-12-04T07:48:49+00:00",
   "recap": "2026-11-29",
   "last_recap_at": "2026-11-29T21:16:16+00:00",
   "open_bell": "2026-12-03",

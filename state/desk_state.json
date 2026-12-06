@@ -1,29 +1,23 @@
 {
  "positions": [],
  "wait_list": {
-  "BNB-USD": {
+  "BCH-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $431.29",
-   "until": "2026-12-06T15:16:10+00:00"
+   "wait_for": "pullback toward $170.07",
+   "until": "2026-12-06T23:14:50+00:00"
   },
-  "XRP-USD": {
+  "LTC-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $0.7396",
-   "until": "2026-12-06T15:16:10+00:00"
-  },
-  "SOL-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $57.00",
-   "until": "2026-12-06T15:16:10+00:00"
+   "wait_for": "pullback toward $33.61",
+   "until": "2026-12-06T23:14:50+00:00"
   }
  },
  "last_analyzed": {
   "BCH-USD": {
-   "at": "2026-12-05T13:13:14+00:00",
-   "rvol": 12.570530987268228
+   "at": "2026-12-06T21:14:50+00:00",
+   "rvol": 2.966754565172392
   },
   "SOL-USD": {
    "at": "2026-12-06T13:16:10+00:00",
@@ -62,8 +56,8 @@
    "rvol": 17.954477528539332
   },
   "LTC-USD": {
-   "at": "2026-12-05T03:34:05+00:00",
-   "rvol": 5.494236934419815
+   "at": "2026-12-06T21:14:50+00:00",
+   "rvol": 2.1992131815236506
   },
   "BNB-USD": {
    "at": "2026-12-06T13:16:10+00:00",
@@ -590,14 +584,30 @@
    "verdict": "WAIT",
    "price": 61.380001068115234,
    "side": "long"
+  },
+  {
+   "at": "2026-12-06T21:14:50+00:00",
+   "symbol": "BCH-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 181.1999969482422,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-06T21:14:50+00:00",
+   "symbol": "LTC-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 34.388999938964844,
+   "side": "long"
   }
  ],
  "realized_total": 0.0,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-06T13:16:10+00:00",
-  "recap": "2026-12-05",
-  "last_recap_at": "2026-12-05T21:16:05+00:00",
+  "last_post_at": "2026-12-06T21:14:50+00:00",
+  "recap": "2026-12-06",
+  "last_recap_at": "2026-12-06T21:14:50+00:00",
   "open_bell": "2026-12-04",
   "stocks_regime": "risk-off"
  }

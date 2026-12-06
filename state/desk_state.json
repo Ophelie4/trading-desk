@@ -1,6 +1,13 @@
 {
  "positions": [],
- "wait_list": {},
+ "wait_list": {
+  "AVAX-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $5.33",
+   "until": "2026-12-06T05:10:18+00:00"
+  }
+ },
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-05T13:13:14+00:00",
@@ -15,8 +22,8 @@
    "rvol": 6.772285924926668
   },
   "AVAX-USD": {
-   "at": "2026-12-01T03:45:14+00:00",
-   "rvol": 4.472133197154329
+   "at": "2026-12-06T03:10:18+00:00",
+   "rvol": 2.313514178724003
   },
   "LINK-USD": {
    "at": "2026-12-05T13:13:14+00:00",
@@ -539,12 +546,20 @@
    "verdict": "SKIP",
    "price": 6.973999977111816,
    "side": "short"
+  },
+  {
+   "at": "2026-12-06T03:10:18+00:00",
+   "symbol": "AVAX-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 5.493000030517578,
+   "side": "long"
   }
  ],
  "realized_total": 0.0,
  "flags": {
-  "crypto_regime": "risk-off",
-  "last_post_at": "2026-12-05T21:16:05+00:00",
+  "crypto_regime": "neutral",
+  "last_post_at": "2026-12-06T03:10:18+00:00",
   "recap": "2026-12-05",
   "last_recap_at": "2026-12-05T21:16:05+00:00",
   "open_bell": "2026-12-04",

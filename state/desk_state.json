@@ -1,17 +1,11 @@
 {
  "positions": [],
  "wait_list": {
-  "BCH-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $170.07",
-   "until": "2026-12-06T23:14:50+00:00"
-  },
   "LTC-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $33.61",
-   "until": "2026-12-06T23:14:50+00:00"
+   "wait_for": "pullback toward $34.40",
+   "until": "2026-12-07T05:19:55+00:00"
   }
  },
  "last_analyzed": {
@@ -56,8 +50,8 @@
    "rvol": 17.954477528539332
   },
   "LTC-USD": {
-   "at": "2026-12-06T21:14:50+00:00",
-   "rvol": 2.1992131815236506
+   "at": "2026-12-07T03:19:55+00:00",
+   "rvol": 2.5184156148776946
   },
   "BNB-USD": {
    "at": "2026-12-06T13:16:10+00:00",
@@ -600,12 +594,20 @@
    "verdict": "WAIT",
    "price": 34.388999938964844,
    "side": "long"
+  },
+  {
+   "at": "2026-12-07T03:19:55+00:00",
+   "symbol": "LTC-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 35.33599853515625,
+   "side": "long"
   }
  ],
  "realized_total": 0.0,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-06T21:14:50+00:00",
+  "last_post_at": "2026-12-07T03:19:55+00:00",
   "recap": "2026-12-06",
   "last_recap_at": "2026-12-06T21:14:50+00:00",
   "open_bell": "2026-12-04",

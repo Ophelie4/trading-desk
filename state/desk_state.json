@@ -1,11 +1,11 @@
 {
  "positions": [],
  "wait_list": {
-  "LTC-USD": {
-   "market": "crypto",
+  "MOD": {
+   "market": "stocks",
    "side": "long",
-   "wait_for": "pullback toward $34.40",
-   "until": "2026-12-07T05:19:55+00:00"
+   "wait_for": "pullback toward $199.37",
+   "until": "2026-12-07T16:02:48+00:00"
   }
  },
  "last_analyzed": {
@@ -88,6 +88,18 @@
   "DOGE-USD": {
    "at": "2026-12-05T13:13:14+00:00",
    "rvol": 12.287060310961936
+  },
+  "MOD": {
+   "at": "2026-12-07T15:02:48+00:00",
+   "rvol": 19.626260893967977
+  },
+  "BHF": {
+   "at": "2026-12-07T15:02:48+00:00",
+   "rvol": 23.20199584805332
+  },
+  "TSLA": {
+   "at": "2026-12-07T15:02:48+00:00",
+   "rvol": 7.486705922600388
   }
  },
  "calls": [
@@ -602,15 +614,39 @@
    "verdict": "WAIT",
    "price": 35.33599853515625,
    "side": "long"
+  },
+  {
+   "at": "2026-12-07T15:02:48+00:00",
+   "symbol": "MOD",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 199.36500549316406,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-07T15:02:48+00:00",
+   "symbol": "BHF",
+   "market": "stocks",
+   "verdict": "SKIP",
+   "price": 35.70500183105469,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-07T15:02:48+00:00",
+   "symbol": "TSLA",
+   "market": "stocks",
+   "verdict": "SKIP",
+   "price": 360.6199951171875,
+   "side": "short"
   }
  ],
  "realized_total": 0.0,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-07T03:19:55+00:00",
+  "last_post_at": "2026-12-07T15:02:48+00:00",
   "recap": "2026-12-06",
   "last_recap_at": "2026-12-06T21:14:50+00:00",
-  "open_bell": "2026-12-04",
-  "stocks_regime": "risk-off"
+  "open_bell": "2026-12-07",
+  "stocks_regime": "neutral"
  }
 }

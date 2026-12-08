@@ -1,13 +1,6 @@
 {
  "positions": [],
- "wait_list": {
-  "MOD": {
-   "market": "stocks",
-   "side": "long",
-   "wait_for": "pullback toward $199.37",
-   "until": "2026-12-07T16:02:48+00:00"
-  }
- },
+ "wait_list": {},
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-06T21:14:50+00:00",
@@ -642,8 +635,8 @@
  ],
  "realized_total": 0.0,
  "flags": {
-  "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-07T15:02:48+00:00",
+  "crypto_regime": "neutral",
+  "last_post_at": "2026-12-08T02:54:50+00:00",
   "recap": "2026-12-06",
   "last_recap_at": "2026-12-06T21:14:50+00:00",
   "open_bell": "2026-12-07",

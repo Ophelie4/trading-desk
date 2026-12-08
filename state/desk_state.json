@@ -1,6 +1,45 @@
 {
- "positions": [],
- "wait_list": {},
+ "positions": [
+  {
+   "id": "EXTR-202612082017",
+   "symbol": "EXTR",
+   "market": "stocks",
+   "side": "long",
+   "entry_type": "limit",
+   "entry": 30.32,
+   "stop": 30.1,
+   "initial_stop": 30.1,
+   "t1": 30.67,
+   "t2": 31.01,
+   "qty": 0.824538,
+   "initial_qty": 0.824538,
+   "risk_per_unit": 0.2279523807951471,
+   "status": "pending",
+   "created_at": "2026-12-08T20:17:24+00:00",
+   "filled_at": null,
+   "last_checked": "2026-12-08T20:15:00+00:00",
+   "partial_done": false,
+   "fills": [],
+   "realized_pnl": 0.0,
+   "opened_et_date": "2026-12-08",
+   "broker": {
+    "qty": 0.824538,
+    "orders": [],
+    "stop_leg": null,
+    "crypto_stop": null,
+    "style": "fractional",
+    "entry_sent": false
+   }
+  }
+ ],
+ "wait_list": {
+  "SPCX": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "pullback toward $133.03",
+   "until": "2026-12-08T21:17:24+00:00"
+  }
+ },
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-06T21:14:50+00:00",
@@ -93,6 +132,18 @@
   "TSLA": {
    "at": "2026-12-07T15:02:48+00:00",
    "rvol": 7.486705922600388
+  },
+  "SPCX": {
+   "at": "2026-12-08T20:17:24+00:00",
+   "rvol": 4.7239113319361055
+  },
+  "COGT": {
+   "at": "2026-12-08T20:17:24+00:00",
+   "rvol": 8.042957088345657
+  },
+  "EXTR": {
+   "at": "2026-12-08T20:17:24+00:00",
+   "rvol": 3.5540829863859793
   }
  },
  "calls": [
@@ -631,15 +682,39 @@
    "verdict": "SKIP",
    "price": 360.6199951171875,
    "side": "short"
+  },
+  {
+   "at": "2026-12-08T20:17:24+00:00",
+   "symbol": "SPCX",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 135.33990478515625,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-08T20:17:24+00:00",
+   "symbol": "COGT",
+   "market": "stocks",
+   "verdict": "SKIP",
+   "price": 26.110000610351562,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-08T20:17:24+00:00",
+   "symbol": "EXTR",
+   "market": "stocks",
+   "verdict": "BUY",
+   "price": 30.764999389648438,
+   "side": "long"
   }
  ],
  "realized_total": 0.0,
  "flags": {
   "crypto_regime": "neutral",
-  "last_post_at": "2026-12-08T07:35:41+00:00",
+  "last_post_at": "2026-12-08T20:17:24+00:00",
   "recap": "2026-12-06",
   "last_recap_at": "2026-12-06T21:14:50+00:00",
-  "open_bell": "2026-12-07",
-  "stocks_regime": "neutral"
+  "open_bell": "2026-12-08",
+  "stocks_regime": "risk-on"
  }
 }

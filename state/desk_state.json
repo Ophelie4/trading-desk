@@ -42,16 +42,23 @@
    "initial_stop": 450.81,
    "t1": 460.26,
    "t2": 465.92,
-   "qty": 0.054994,
+   "qty": 0.0,
    "initial_qty": 0.054994,
    "risk_per_unit": 3.7772256451560793,
-   "status": "open",
+   "status": "closed",
    "created_at": "2026-12-09T22:19:20+00:00",
    "filled_at": "2026-12-09T22:19:20+00:00",
-   "last_checked": "2026-12-09T22:15:00+00:00",
+   "last_checked": "2026-12-10T01:30:00+00:00",
    "partial_done": false,
-   "fills": [],
-   "realized_pnl": 0.0,
+   "fills": [
+    {
+     "price": 450.81,
+     "qty": 0.054994,
+     "why": "stopped out",
+     "at": "2026-12-10T04:02:35+00:00"
+    }
+   ],
+   "realized_pnl": -0.2078773199999985,
    "opened_et_date": "2026-12-09",
    "broker": {
     "qty": 0.054994,
@@ -61,21 +68,18 @@
     "style": "crypto",
     "entry_sent": false,
     "error": "422 {\"code\":42210000,\"message\":\"asset \\\"BNB/USD\\\" not found\"}"
-   }
+   },
+   "closed_at": "2026-12-10T04:02:35+00:00",
+   "closed_et_date": "2026-12-09",
+   "r_multiple": -1.000734495395437
   }
  ],
  "wait_list": {
-  "XRP-USD": {
+  "BTC-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "a 5-minute close above $0.8180",
-   "until": "2026-12-10T00:19:20+00:00"
-  },
-  "SOL-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "a 5-minute close above $62.24",
-   "until": "2026-12-10T00:19:20+00:00"
+   "wait_for": "pullback toward $48,813.31",
+   "until": "2026-12-10T06:02:35+00:00"
   }
  },
  "last_analyzed": {
@@ -100,8 +104,8 @@
    "rvol": 15.095913536844304
   },
   "BTC-USD": {
-   "at": "2026-12-05T03:01:03+00:00",
-   "rvol": 13.687716183606831
+   "at": "2026-12-10T04:02:35+00:00",
+   "rvol": 2.116932449728652
   },
   "ETH-USD": {
    "at": "2026-12-05T03:34:05+00:00",
@@ -768,12 +772,20 @@
    "verdict": "BUY",
    "price": 454.5899963378906,
    "side": "long"
+  },
+  {
+   "at": "2026-12-10T04:02:35+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 48813.30859375,
+   "side": "long"
   }
  ],
- "realized_total": 0.0,
+ "realized_total": -0.2078773199999985,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-09T22:19:20+00:00",
+  "last_post_at": "2026-12-10T04:02:35+00:00",
   "recap": "2026-12-06",
   "last_recap_at": "2026-12-06T21:14:50+00:00",
   "open_bell": "2026-12-08",

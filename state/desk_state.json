@@ -74,14 +74,7 @@
    "r_multiple": -1.000734495395437
   }
  ],
- "wait_list": {
-  "BTC-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $48,813.31",
-   "until": "2026-12-10T06:02:35+00:00"
-  }
- },
+ "wait_list": {},
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-06T21:14:50+00:00",
@@ -784,8 +777,8 @@
  ],
  "realized_total": -0.2078773199999985,
  "flags": {
-  "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-10T04:02:35+00:00",
+  "crypto_regime": "neutral",
+  "last_post_at": "2026-12-10T11:14:18+00:00",
   "recap": "2026-12-06",
   "last_recap_at": "2026-12-06T21:14:50+00:00",
   "open_bell": "2026-12-08",

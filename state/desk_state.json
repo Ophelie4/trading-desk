@@ -74,11 +74,18 @@
    "r_multiple": -1.000734495395437
   }
  ],
- "wait_list": {},
+ "wait_list": {
+  "BCH-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $183.98",
+   "until": "2026-12-12T01:16:51+00:00"
+  }
+ },
  "last_analyzed": {
   "BCH-USD": {
-   "at": "2026-12-06T21:14:50+00:00",
-   "rvol": 2.966754565172392
+   "at": "2026-12-11T23:16:51+00:00",
+   "rvol": 2.1568260961472134
   },
   "SOL-USD": {
    "at": "2026-12-09T22:19:20+00:00",
@@ -781,12 +788,20 @@
    "verdict": "SKIP",
    "price": 7.039999961853027,
    "side": "short"
+  },
+  {
+   "at": "2026-12-11T23:16:51+00:00",
+   "symbol": "BCH-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 189.32000732421875,
+   "side": "long"
   }
  ],
  "realized_total": -0.2078773199999985,
  "flags": {
-  "crypto_regime": "risk-off",
-  "last_post_at": "2026-12-11T06:31:46+00:00",
+  "crypto_regime": "neutral",
+  "last_post_at": "2026-12-11T23:16:51+00:00",
   "recap": "2026-12-06",
   "last_recap_at": "2026-12-06T21:14:50+00:00",
   "open_bell": "2026-12-08",

@@ -75,11 +75,11 @@
   }
  ],
  "wait_list": {
-  "AVAX-USD": {
+  "BTC-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $5.80",
-   "until": "2026-12-12T08:29:12+00:00"
+   "wait_for": "pullback toward $47,025.15",
+   "until": "2026-12-12T16:40:29+00:00"
   }
  },
  "last_analyzed": {
@@ -104,8 +104,8 @@
    "rvol": 2.9540708108990046
   },
   "BTC-USD": {
-   "at": "2026-12-10T04:02:35+00:00",
-   "rvol": 2.116932449728652
+   "at": "2026-12-12T14:40:29+00:00",
+   "rvol": 0.9827290277521545
   },
   "ETH-USD": {
    "at": "2026-12-05T03:34:05+00:00",
@@ -804,12 +804,20 @@
    "verdict": "WAIT",
    "price": 5.881999969482422,
    "side": "long"
+  },
+  {
+   "at": "2026-12-12T14:40:29+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 48072.9609375,
+   "side": "long"
   }
  ],
  "realized_total": -0.2078773199999985,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-12T06:29:12+00:00",
+  "last_post_at": "2026-12-12T14:40:29+00:00",
   "recap": "2026-12-06",
   "last_recap_at": "2026-12-06T21:14:50+00:00",
   "open_bell": "2026-12-08",

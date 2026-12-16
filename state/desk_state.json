@@ -115,14 +115,53 @@
    "closed_at": "2026-12-16T06:26:51+00:00",
    "closed_et_date": "2026-12-16",
    "r_multiple": -0.9971554597850565
+  },
+  {
+   "id": "XENE-202612161953",
+   "symbol": "XENE",
+   "market": "stocks",
+   "side": "long",
+   "entry_type": "market",
+   "entry": 53.29,
+   "stop": 52.96,
+   "initial_stop": 52.96,
+   "t1": 53.79,
+   "t2": 54.29,
+   "qty": 0.468192,
+   "initial_qty": 0.468192,
+   "risk_per_unit": 0.3347715960523069,
+   "status": "open",
+   "created_at": "2026-12-16T19:53:03+00:00",
+   "filled_at": "2026-12-16T19:53:03+00:00",
+   "last_checked": "2026-12-16T19:50:00+00:00",
+   "partial_done": false,
+   "fills": [],
+   "realized_pnl": 0.0,
+   "opened_et_date": "2026-12-16",
+   "broker": {
+    "qty": 0.468192,
+    "orders": [
+     "54f59e41-5af5-4475-8c1a-11b4122cccf9"
+    ],
+    "stop_leg": null,
+    "crypto_stop": "fe0b7ddc-579b-406e-b3da-c55c0f78f381",
+    "style": "fractional",
+    "entry_sent": true
+   }
   }
  ],
  "wait_list": {
-  "LTC-USD": {
-   "market": "crypto",
+  "EXK": {
+   "market": "stocks",
    "side": "long",
-   "wait_for": "pullback toward $40.99",
-   "until": "2026-12-16T11:46:49+00:00"
+   "wait_for": "pullback toward $7.72",
+   "until": "2026-12-16T20:53:03+00:00"
+  },
+  "JBL": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "pullback toward $277.48",
+   "until": "2026-12-16T20:53:03+00:00"
   }
  },
  "last_analyzed": {
@@ -147,8 +186,8 @@
    "rvol": 4.161269526407141
   },
   "BTC-USD": {
-   "at": "2026-12-16T09:46:49+00:00",
-   "rvol": 4.238788967768833
+   "at": "2026-12-16T19:53:03+00:00",
+   "rvol": 1.8132365445517482
   },
   "ETH-USD": {
    "at": "2026-12-15T15:59:40+00:00",
@@ -253,6 +292,18 @@
   "RLAY": {
    "at": "2026-12-15T15:59:40+00:00",
    "rvol": 4.829797543311195
+  },
+  "XENE": {
+   "at": "2026-12-16T19:53:03+00:00",
+   "rvol": 13.21533407228108
+  },
+  "EXK": {
+   "at": "2026-12-16T19:53:03+00:00",
+   "rvol": 15.369070815988808
+  },
+  "JBL": {
+   "at": "2026-12-16T19:53:03+00:00",
+   "rvol": 9.702747048647348
   }
  },
  "calls": [
@@ -1079,15 +1130,47 @@
    "verdict": "SKIP",
    "price": 43834.3515625,
    "side": "short"
+  },
+  {
+   "at": "2026-12-16T19:53:03+00:00",
+   "symbol": "XENE",
+   "market": "stocks",
+   "verdict": "BUY",
+   "price": 53.290000915527344,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-16T19:53:03+00:00",
+   "symbol": "EXK",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 7.815000057220459,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-16T19:53:03+00:00",
+   "symbol": "JBL",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 281.7099914550781,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-16T19:53:03+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 43708.12890625,
+   "side": "short"
   }
  ],
  "realized_total": -0.3840885199999987,
  "flags": {
-  "crypto_regime": "neutral",
-  "last_post_at": "2026-12-16T09:46:49+00:00",
+  "crypto_regime": "risk-off",
+  "last_post_at": "2026-12-16T19:53:03+00:00",
   "recap": "2026-12-06",
   "last_recap_at": "2026-12-06T21:14:50+00:00",
-  "open_bell": "2026-12-15",
-  "stocks_regime": "risk-off"
+  "open_bell": "2026-12-16",
+  "stocks_regime": "risk-on"
  }
 }

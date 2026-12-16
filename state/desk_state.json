@@ -127,16 +127,23 @@
    "initial_stop": 52.96,
    "t1": 53.79,
    "t2": 54.29,
-   "qty": 0.468192,
+   "qty": 0.0,
    "initial_qty": 0.468192,
    "risk_per_unit": 0.3347715960523069,
-   "status": "open",
+   "status": "closed",
    "created_at": "2026-12-16T19:53:03+00:00",
    "filled_at": "2026-12-16T19:53:03+00:00",
-   "last_checked": "2026-12-16T19:50:00+00:00",
+   "last_checked": "2026-12-16T20:00:00+00:00",
    "partial_done": false,
-   "fills": [],
-   "realized_pnl": 0.0,
+   "fills": [
+    {
+     "price": 52.96,
+     "qty": 0.468192,
+     "why": "stopped out",
+     "at": "2026-12-16T21:38:31+00:00"
+    }
+   ],
+   "realized_pnl": -0.1545033599999992,
    "opened_et_date": "2026-12-16",
    "broker": {
     "qty": 0.468192,
@@ -147,23 +154,13 @@
     "crypto_stop": "fe0b7ddc-579b-406e-b3da-c55c0f78f381",
     "style": "fractional",
     "entry_sent": true
-   }
+   },
+   "closed_at": "2026-12-16T21:38:31+00:00",
+   "closed_et_date": "2026-12-16",
+   "r_multiple": -0.9857467117623593
   }
  ],
- "wait_list": {
-  "EXK": {
-   "market": "stocks",
-   "side": "long",
-   "wait_for": "pullback toward $7.72",
-   "until": "2026-12-16T20:53:03+00:00"
-  },
-  "JBL": {
-   "market": "stocks",
-   "side": "long",
-   "wait_for": "pullback toward $277.48",
-   "until": "2026-12-16T20:53:03+00:00"
-  }
- },
+ "wait_list": {},
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-15T10:44:29+00:00",
@@ -1164,12 +1161,12 @@
    "side": "short"
   }
  ],
- "realized_total": -0.3840885199999987,
+ "realized_total": -0.5385918799999979,
  "flags": {
-  "crypto_regime": "risk-off",
-  "last_post_at": "2026-12-16T19:53:03+00:00",
-  "recap": "2026-12-06",
-  "last_recap_at": "2026-12-06T21:14:50+00:00",
+  "crypto_regime": "neutral",
+  "last_post_at": "2026-12-16T21:38:31+00:00",
+  "recap": "2026-12-16",
+  "last_recap_at": "2026-12-16T21:38:31+00:00",
   "open_bell": "2026-12-16",
   "stocks_regime": "risk-on"
  }

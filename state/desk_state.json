@@ -84,16 +84,23 @@
    "initial_stop": 22.38,
    "t1": 23.18,
    "t2": 23.66,
-   "qty": 0.55066,
+   "qty": 0.0,
    "initial_qty": 0.55066,
    "risk_per_unit": 0.320912849505912,
-   "status": "open",
+   "status": "closed",
    "created_at": "2026-12-15T15:59:40+00:00",
    "filled_at": "2026-12-15T15:59:40+00:00",
-   "last_checked": "2026-12-15T15:55:00+00:00",
+   "last_checked": "2026-12-15T18:00:00+00:00",
    "partial_done": false,
-   "fills": [],
-   "realized_pnl": 0.0,
+   "fills": [
+    {
+     "price": 22.38,
+     "qty": 0.55066,
+     "why": "stopped out",
+     "at": "2026-12-16T06:26:51+00:00"
+    }
+   ],
+   "realized_pnl": -0.17621120000000018,
    "opened_et_date": "2026-12-15",
    "broker": {
     "qty": 0.55066,
@@ -104,23 +111,13 @@
     "crypto_stop": "31df3757-344e-414b-9498-91663b3be89a",
     "style": "fractional",
     "entry_sent": true
-   }
+   },
+   "closed_at": "2026-12-16T06:26:51+00:00",
+   "closed_et_date": "2026-12-16",
+   "r_multiple": -0.9971554597850565
   }
  ],
- "wait_list": {
-  "MANE": {
-   "market": "stocks",
-   "side": "long",
-   "wait_for": "a 5-minute close above $149.38",
-   "until": "2026-12-15T16:59:40+00:00"
-  },
-  "KOD": {
-   "market": "stocks",
-   "side": "long",
-   "wait_for": "a 5-minute close above $133.54",
-   "until": "2026-12-15T16:59:40+00:00"
-  }
- },
+ "wait_list": {},
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-15T10:44:29+00:00",
@@ -1061,10 +1058,10 @@
    "side": "short"
   }
  ],
- "realized_total": -0.2078773199999985,
+ "realized_total": -0.3840885199999987,
  "flags": {
-  "crypto_regime": "risk-off",
-  "last_post_at": "2026-12-15T15:59:40+00:00",
+  "crypto_regime": "neutral",
+  "last_post_at": "2026-12-16T06:26:51+00:00",
   "recap": "2026-12-06",
   "last_recap_at": "2026-12-06T21:14:50+00:00",
   "open_bell": "2026-12-15",

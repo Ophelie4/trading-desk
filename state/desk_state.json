@@ -170,16 +170,23 @@
    "initial_stop": 264.21,
    "t1": 271.58,
    "t2": 276.0,
-   "qty": 0.093252,
+   "qty": 0.0,
    "initial_qty": 0.093252,
    "risk_per_unit": 2.947306401880465,
-   "status": "open",
+   "status": "closed",
    "created_at": "2026-12-17T18:18:59+00:00",
    "filled_at": "2026-12-17T18:18:59+00:00",
-   "last_checked": "2026-12-17T18:15:00+00:00",
+   "last_checked": "2026-12-17T18:35:00+00:00",
    "partial_done": false,
-   "fills": [],
-   "realized_pnl": 0.0,
+   "fills": [
+    {
+     "price": 264.21,
+     "qty": 0.093252,
+     "why": "stopped out",
+     "at": "2026-12-17T22:14:44+00:00"
+    }
+   ],
+   "realized_pnl": -0.2741608799999998,
    "opened_et_date": "2026-12-17",
    "broker": {
     "qty": 0.093252,
@@ -190,7 +197,10 @@
     "crypto_stop": "317b7509-dfc5-4164-9200-668c7ec5e3c3",
     "style": "fractional",
     "entry_sent": true
-   }
+   },
+   "closed_at": "2026-12-17T22:14:44+00:00",
+   "closed_et_date": "2026-12-17",
+   "r_multiple": -0.9975209900552565
   },
   {
    "id": "KMX-202612171818",
@@ -203,51 +213,57 @@
    "initial_stop": 55.92,
    "t1": 57.01,
    "t2": 57.66,
-   "qty": 0.442024,
+   "qty": 0.0,
    "initial_qty": 0.442024,
    "risk_per_unit": 0.43555724728274203,
-   "status": "pending",
+   "status": "closed",
    "created_at": "2026-12-17T18:18:59+00:00",
-   "filled_at": null,
-   "last_checked": "2026-12-17T18:15:00+00:00",
+   "filled_at": "2026-12-17T18:20:00+00:00",
+   "last_checked": "2026-12-17T18:50:00+00:00",
    "partial_done": false,
-   "fills": [],
-   "realized_pnl": 0.0,
+   "fills": [
+    {
+     "price": 55.92,
+     "qty": 0.442024,
+     "why": "stopped out",
+     "at": "2026-12-17T22:14:44+00:00"
+    }
+   ],
+   "realized_pnl": -0.19449055999999898,
    "opened_et_date": "2026-12-17",
    "broker": {
     "qty": 0.442024,
-    "orders": [],
+    "orders": [
+     "1e494ea6-ffe4-46ae-832d-d8a21e5a43f1"
+    ],
     "stop_leg": null,
     "crypto_stop": null,
     "style": "fractional",
-    "entry_sent": false
-   }
+    "entry_sent": true
+   },
+   "closed_at": "2026-12-17T22:14:44+00:00",
+   "closed_et_date": "2026-12-17",
+   "r_multiple": -1.0102001579470257
   }
  ],
  "wait_list": {
-  "BTC-USD": {
+  "LINK-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $45,047.11",
-   "until": "2026-12-17T20:18:59+00:00"
-  },
-  "NVDA": {
-   "market": "stocks",
-   "side": "long",
-   "wait_for": "pullback toward $135.57",
-   "until": "2026-12-17T19:18:59+00:00"
-  },
-  "ETH-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $1,425.25",
-   "until": "2026-12-17T20:18:59+00:00"
+   "wait_for": "pullback toward $7.36",
+   "until": "2026-12-18T00:14:44+00:00"
   },
   "XRP-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $0.7591",
-   "until": "2026-12-17T20:18:59+00:00"
+   "wait_for": "pullback toward $0.7704",
+   "until": "2026-12-18T00:14:44+00:00"
+  },
+  "BTC-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $45,403.16",
+   "until": "2026-12-18T00:14:44+00:00"
   }
  },
  "last_analyzed": {
@@ -260,20 +276,20 @@
    "rvol": 3.350850266368601
   },
   "XRP-USD": {
-   "at": "2026-12-17T18:18:59+00:00",
-   "rvol": 2.1960906044864013
+   "at": "2026-12-17T22:14:44+00:00",
+   "rvol": 2.0660911571319946
   },
   "AVAX-USD": {
    "at": "2026-12-17T02:15:35+00:00",
    "rvol": 2.7415719780381105
   },
   "LINK-USD": {
-   "at": "2026-12-17T09:38:12+00:00",
-   "rvol": 2.8835095407168847
+   "at": "2026-12-17T22:14:44+00:00",
+   "rvol": 3.162064266864446
   },
   "BTC-USD": {
-   "at": "2026-12-17T18:18:59+00:00",
-   "rvol": 1.04383280169378
+   "at": "2026-12-17T22:14:44+00:00",
+   "rvol": 2.48831483487166
   },
   "ETH-USD": {
    "at": "2026-12-17T18:18:59+00:00",
@@ -1392,12 +1408,36 @@
    "verdict": "WAIT",
    "price": 0.7768999934196472,
    "side": "long"
+  },
+  {
+   "at": "2026-12-17T22:14:44+00:00",
+   "symbol": "LINK-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 7.638000011444092,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-17T22:14:44+00:00",
+   "symbol": "XRP-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 0.7777000069618225,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-17T22:14:44+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 45779.7890625,
+   "side": "long"
   }
  ],
- "realized_total": -0.5385918799999979,
+ "realized_total": -1.0072433199999966,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-17T18:18:59+00:00",
+  "last_post_at": "2026-12-17T22:14:44+00:00",
   "recap": "2026-12-16",
   "last_recap_at": "2026-12-16T21:38:31+00:00",
   "open_bell": "2026-12-17",

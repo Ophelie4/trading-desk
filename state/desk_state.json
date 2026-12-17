@@ -161,23 +161,29 @@
   }
  ],
  "wait_list": {
-  "LINK-USD": {
-   "market": "crypto",
+  "MRNA": {
+   "market": "stocks",
    "side": "long",
-   "wait_for": "pullback toward $7.11",
-   "until": "2026-12-17T11:38:12+00:00"
+   "wait_for": "pullback toward $262.51",
+   "until": "2026-12-17T17:27:52+00:00"
+  },
+  "KMX": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "pullback toward $55.23",
+   "until": "2026-12-17T17:27:52+00:00"
+  },
+  "TSLA": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "a 5-minute close above $378.88",
+   "until": "2026-12-17T17:27:52+00:00"
   },
   "BTC-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $44,071.84",
-   "until": "2026-12-17T11:38:12+00:00"
-  },
-  "BNB-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $428.10",
-   "until": "2026-12-17T11:38:12+00:00"
+   "wait_for": "pullback toward $44,743.97",
+   "until": "2026-12-17T18:27:52+00:00"
   }
  },
  "last_analyzed": {
@@ -202,8 +208,8 @@
    "rvol": 2.8835095407168847
   },
   "BTC-USD": {
-   "at": "2026-12-17T09:38:12+00:00",
-   "rvol": 2.7687958846558915
+   "at": "2026-12-17T16:27:52+00:00",
+   "rvol": 1.9347581450119289
   },
   "ETH-USD": {
    "at": "2026-12-15T15:59:40+00:00",
@@ -270,8 +276,8 @@
    "rvol": 23.20199584805332
   },
   "TSLA": {
-   "at": "2026-12-07T15:02:48+00:00",
-   "rvol": 7.486705922600388
+   "at": "2026-12-17T16:27:52+00:00",
+   "rvol": 4.168891674327557
   },
   "SPCX": {
    "at": "2026-12-08T20:17:24+00:00",
@@ -320,6 +326,14 @@
   "JBL": {
    "at": "2026-12-16T19:53:03+00:00",
    "rvol": 9.702747048647348
+  },
+  "MRNA": {
+   "at": "2026-12-17T16:27:52+00:00",
+   "rvol": 10.752673191763105
+  },
+  "KMX": {
+   "at": "2026-12-17T16:27:52+00:00",
+   "rvol": 4.251565108681211
   }
  },
  "calls": [
@@ -1234,15 +1248,47 @@
    "verdict": "WAIT",
    "price": 432.17999267578125,
    "side": "long"
+  },
+  {
+   "at": "2026-12-17T16:27:52+00:00",
+   "symbol": "MRNA",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 273.010009765625,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-17T16:27:52+00:00",
+   "symbol": "KMX",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 57.89500045776367,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-17T16:27:52+00:00",
+   "symbol": "TSLA",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 376.92999267578125,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-17T16:27:52+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 45543.53125,
+   "side": "long"
   }
  ],
  "realized_total": -0.5385918799999979,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-17T09:38:12+00:00",
+  "last_post_at": "2026-12-17T16:27:52+00:00",
   "recap": "2026-12-16",
   "last_recap_at": "2026-12-16T21:38:31+00:00",
-  "open_bell": "2026-12-16",
+  "open_bell": "2026-12-17",
   "stocks_regime": "risk-on"
  }
 }

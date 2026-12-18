@@ -250,24 +250,36 @@
   "BB": {
    "market": "stocks",
    "side": "long",
-   "wait_for": "pullback toward $12.86",
-   "until": "2026-12-18T15:55:21+00:00"
+   "wait_for": "pullback toward $12.67",
+   "until": "2026-12-18T19:02:07+00:00"
   },
-  "CCL": {
+  "GRND": {
    "market": "stocks",
    "side": "long",
-   "wait_for": "pullback toward $30.55",
-   "until": "2026-12-18T15:55:21+00:00"
+   "wait_for": "pullback toward $18.40",
+   "until": "2026-12-18T19:02:07+00:00"
+  },
+  "DRI": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "pullback toward $245.48",
+   "until": "2026-12-18T19:02:07+00:00"
+  },
+  "LINK-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $7.63",
+   "until": "2026-12-18T20:02:07+00:00"
   }
  },
  "last_analyzed": {
   "BCH-USD": {
-   "at": "2026-12-18T14:55:21+00:00",
-   "rvol": 2.1704064533149037
+   "at": "2026-12-18T18:02:07+00:00",
+   "rvol": 2.651917675598273
   },
   "SOL-USD": {
-   "at": "2026-12-18T14:55:21+00:00",
-   "rvol": 3.8620364955545203
+   "at": "2026-12-18T18:02:07+00:00",
+   "rvol": 3.0064703821903946
   },
   "XRP-USD": {
    "at": "2026-12-17T22:14:44+00:00",
@@ -278,8 +290,8 @@
    "rvol": 4.195863074723284
   },
   "LINK-USD": {
-   "at": "2026-12-17T22:14:44+00:00",
-   "rvol": 3.162064266864446
+   "at": "2026-12-18T18:02:07+00:00",
+   "rvol": 2.498022157893939
   },
   "BTC-USD": {
    "at": "2026-12-18T01:25:25+00:00",
@@ -410,8 +422,8 @@
    "rvol": 6.7878331573763555
   },
   "BB": {
-   "at": "2026-12-18T14:55:21+00:00",
-   "rvol": 6.561414452918836
+   "at": "2026-12-18T18:02:07+00:00",
+   "rvol": 6.571678538834473
   },
   "SIG": {
    "at": "2026-12-18T14:55:21+00:00",
@@ -420,6 +432,14 @@
   "CCL": {
    "at": "2026-12-18T14:55:21+00:00",
    "rvol": 6.240225358968418
+  },
+  "GRND": {
+   "at": "2026-12-18T18:02:07+00:00",
+   "rvol": 3.8580359019855908
+  },
+  "DRI": {
+   "at": "2026-12-18T18:02:07+00:00",
+   "rvol": 3.9914437351938514
   }
  },
  "calls": [
@@ -1494,15 +1514,63 @@
    "verdict": "SKIP",
    "price": 5.920000076293945,
    "side": "short"
+  },
+  {
+   "at": "2026-12-18T18:02:07+00:00",
+   "symbol": "BB",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 12.670000076293945,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-18T18:02:07+00:00",
+   "symbol": "GRND",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 18.594999313354492,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-18T18:02:07+00:00",
+   "symbol": "DRI",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 247.25,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-18T18:02:07+00:00",
+   "symbol": "SOL-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 57.41999816894531,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-18T18:02:07+00:00",
+   "symbol": "BCH-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 178.60000610351562,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-18T18:02:07+00:00",
+   "symbol": "LINK-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 7.715000152587891,
+   "side": "long"
   }
  ],
  "realized_total": -1.0072433199999966,
  "flags": {
   "crypto_regime": "neutral",
-  "last_post_at": "2026-12-18T14:55:21+00:00",
+  "last_post_at": "2026-12-18T18:02:07+00:00",
   "recap": "2026-12-16",
   "last_recap_at": "2026-12-16T21:38:31+00:00",
   "open_bell": "2026-12-18",
-  "stocks_regime": "neutral"
+  "stocks_regime": "risk-on"
  }
 }

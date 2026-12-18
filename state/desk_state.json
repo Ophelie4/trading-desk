@@ -246,23 +246,36 @@
    "r_multiple": -1.0102001579470257
   }
  ],
- "wait_list": {},
+ "wait_list": {
+  "BB": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "pullback toward $12.86",
+   "until": "2026-12-18T15:55:21+00:00"
+  },
+  "CCL": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "pullback toward $30.55",
+   "until": "2026-12-18T15:55:21+00:00"
+  }
+ },
  "last_analyzed": {
   "BCH-USD": {
-   "at": "2026-12-15T10:44:29+00:00",
-   "rvol": 4.030098103603973
+   "at": "2026-12-18T14:55:21+00:00",
+   "rvol": 2.1704064533149037
   },
   "SOL-USD": {
-   "at": "2026-12-15T15:59:40+00:00",
-   "rvol": 3.350850266368601
+   "at": "2026-12-18T14:55:21+00:00",
+   "rvol": 3.8620364955545203
   },
   "XRP-USD": {
    "at": "2026-12-17T22:14:44+00:00",
    "rvol": 2.0660911571319946
   },
   "AVAX-USD": {
-   "at": "2026-12-17T02:15:35+00:00",
-   "rvol": 2.7415719780381105
+   "at": "2026-12-18T14:55:21+00:00",
+   "rvol": 4.195863074723284
   },
   "LINK-USD": {
    "at": "2026-12-17T22:14:44+00:00",
@@ -395,6 +408,18 @@
   "KMX": {
    "at": "2026-12-17T18:18:59+00:00",
    "rvol": 6.7878331573763555
+  },
+  "BB": {
+   "at": "2026-12-18T14:55:21+00:00",
+   "rvol": 6.561414452918836
+  },
+  "SIG": {
+   "at": "2026-12-18T14:55:21+00:00",
+   "rvol": 7.477794557278022
+  },
+  "CCL": {
+   "at": "2026-12-18T14:55:21+00:00",
+   "rvol": 6.240225358968418
   }
  },
  "calls": [
@@ -1421,15 +1446,63 @@
    "verdict": "SKIP",
    "price": 45287.609375,
    "side": "long"
+  },
+  {
+   "at": "2026-12-18T14:55:21+00:00",
+   "symbol": "BB",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 13.46500015258789,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-18T14:55:21+00:00",
+   "symbol": "SIG",
+   "market": "stocks",
+   "verdict": "SKIP",
+   "price": 98.18000030517578,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-18T14:55:21+00:00",
+   "symbol": "CCL",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 30.54669952392578,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-18T14:55:21+00:00",
+   "symbol": "BCH-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 173.99000549316406,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-18T14:55:21+00:00",
+   "symbol": "SOL-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 55.56999969482422,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-18T14:55:21+00:00",
+   "symbol": "AVAX-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 5.920000076293945,
+   "side": "short"
   }
  ],
  "realized_total": -1.0072433199999966,
  "flags": {
   "crypto_regime": "neutral",
-  "last_post_at": "2026-12-18T08:02:07+00:00",
+  "last_post_at": "2026-12-18T14:55:21+00:00",
   "recap": "2026-12-16",
   "last_recap_at": "2026-12-16T21:38:31+00:00",
-  "open_bell": "2026-12-17",
-  "stocks_regime": "risk-on"
+  "open_bell": "2026-12-18",
+  "stocks_regime": "neutral"
  }
 }

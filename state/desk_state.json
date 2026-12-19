@@ -246,26 +246,7 @@
    "r_multiple": -1.0102001579470257
   }
  ],
- "wait_list": {
-  "XRP-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $0.7890",
-   "until": "2026-12-19T19:35:46+00:00"
-  },
-  "SOL-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $59.11",
-   "until": "2026-12-19T19:35:46+00:00"
-  },
-  "BCH-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $183.21",
-   "until": "2026-12-19T19:35:46+00:00"
-  }
- },
+ "wait_list": {},
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-19T17:35:46+00:00",
@@ -1649,9 +1630,9 @@
  "realized_total": -1.0072433199999966,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-19T17:35:46+00:00",
-  "recap": "2026-12-18",
-  "last_recap_at": "2026-12-18T21:50:20+00:00",
+  "last_post_at": "2026-12-19T21:12:24+00:00",
+  "recap": "2026-12-19",
+  "last_recap_at": "2026-12-19T21:12:24+00:00",
   "open_bell": "2026-12-18",
   "stocks_regime": "risk-on"
  }

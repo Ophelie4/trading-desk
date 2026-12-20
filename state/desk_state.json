@@ -246,14 +246,7 @@
    "r_multiple": -1.0102001579470257
   }
  ],
- "wait_list": {
-  "ETH-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "a 5-minute close above $1,565.00",
-   "until": "2026-12-20T02:48:41+00:00"
-  }
- },
+ "wait_list": {},
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-19T17:35:46+00:00",
@@ -268,8 +261,8 @@
    "rvol": 3.8958321094989135
   },
   "AVAX-USD": {
-   "at": "2026-12-18T14:55:21+00:00",
-   "rvol": 4.195863074723284
+   "at": "2026-12-20T06:08:10+00:00",
+   "rvol": 3.630287670863552
   },
   "LINK-USD": {
    "at": "2026-12-19T01:11:45+00:00",
@@ -1640,12 +1633,20 @@
    "verdict": "WAIT",
    "price": 1562.6199951171875,
    "side": "long"
+  },
+  {
+   "at": "2026-12-20T06:08:10+00:00",
+   "symbol": "AVAX-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 6.00600004196167,
+   "side": "short"
   }
  ],
  "realized_total": -1.0072433199999966,
  "flags": {
-  "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-20T00:48:41+00:00",
+  "crypto_regime": "neutral",
+  "last_post_at": "2026-12-20T06:08:10+00:00",
   "recap": "2026-12-19",
   "last_recap_at": "2026-12-19T21:12:24+00:00",
   "open_bell": "2026-12-18",

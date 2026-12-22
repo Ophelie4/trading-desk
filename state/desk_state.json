@@ -244,16 +244,40 @@
    "closed_at": "2026-12-17T22:14:44+00:00",
    "closed_et_date": "2026-12-17",
    "r_multiple": -1.0102001579470257
-  }
- ],
- "wait_list": {
-  "MP": {
+  },
+  {
+   "id": "MP-202612221952",
+   "symbol": "MP",
    "market": "stocks",
    "side": "long",
-   "wait_for": "pullback toward $40.15",
-   "until": "2026-12-22T20:11:14+00:00"
+   "entry_type": "limit",
+   "entry": 41.1,
+   "stop": 40.84,
+   "initial_stop": 40.84,
+   "t1": 41.49,
+   "t2": 41.88,
+   "qty": 0.603892,
+   "initial_qty": 0.603892,
+   "risk_per_unit": 0.25886181089594945,
+   "status": "pending",
+   "created_at": "2026-12-22T19:52:45+00:00",
+   "filled_at": null,
+   "last_checked": "2026-12-22T19:50:00+00:00",
+   "partial_done": false,
+   "fills": [],
+   "realized_pnl": 0.0,
+   "opened_et_date": "2026-12-22",
+   "broker": {
+    "qty": 0.603892,
+    "orders": [],
+    "stop_leg": null,
+    "crypto_stop": null,
+    "style": "fractional",
+    "entry_sent": false
+   }
   }
- },
+ ],
+ "wait_list": {},
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-22T03:15:35+00:00",
@@ -324,8 +348,8 @@
    "rvol": 18.334846765039728
   },
   "QQQ": {
-   "at": "2026-12-04T16:54:28+00:00",
-   "rvol": 9.816258780925095
+   "at": "2026-12-22T19:52:45+00:00",
+   "rvol": 2.9961987166931165
   },
   "NVDA": {
    "at": "2026-12-17T18:18:59+00:00",
@@ -436,12 +460,16 @@
    "rvol": 5.134215119904932
   },
   "MP": {
-   "at": "2026-12-22T19:11:14+00:00",
-   "rvol": 7.318012718086231
+   "at": "2026-12-22T19:52:45+00:00",
+   "rvol": 11.618765816389104
   },
   "LITE": {
    "at": "2026-12-22T19:11:14+00:00",
    "rvol": 2.285852104335132
+  },
+  "AMD": {
+   "at": "2026-12-22T19:52:45+00:00",
+   "rvol": 1.5689779317081325
   }
  },
  "calls": [
@@ -1804,12 +1832,36 @@
    "verdict": "SKIP",
    "price": 629.1699829101562,
    "side": "short"
+  },
+  {
+   "at": "2026-12-22T19:52:45+00:00",
+   "symbol": "AMD",
+   "market": "stocks",
+   "verdict": "SKIP",
+   "price": 471.3999938964844,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-22T19:52:45+00:00",
+   "symbol": "MP",
+   "market": "stocks",
+   "verdict": "BUY",
+   "price": 41.54999923706055,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-22T19:52:45+00:00",
+   "symbol": "QQQ",
+   "market": "stocks",
+   "verdict": "SKIP",
+   "price": 667.5999755859375,
+   "side": "short"
   }
  ],
  "realized_total": -1.0072433199999966,
  "flags": {
   "crypto_regime": "neutral",
-  "last_post_at": "2026-12-22T19:11:14+00:00",
+  "last_post_at": "2026-12-22T19:52:45+00:00",
   "recap": "2026-12-21",
   "last_recap_at": "2026-12-21T21:37:57+00:00",
   "open_bell": "2026-12-22",

@@ -287,20 +287,53 @@
    "closed_at": "2026-12-23T00:19:43+00:00",
    "closed_et_date": "2026-12-22",
    "r_multiple": -1.0043968984845975
+  },
+  {
+   "id": "BTC-USD-202612230209",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "side": "long",
+   "entry_type": "limit",
+   "entry": 46604.73,
+   "stop": 46430.25,
+   "initial_stop": 46430.25,
+   "t1": 46866.45,
+   "t2": 47128.17,
+   "qty": 0.000532,
+   "initial_qty": 0.000532,
+   "risk_per_unit": 174.48075146742102,
+   "status": "pending",
+   "created_at": "2026-12-23T02:09:32+00:00",
+   "filled_at": null,
+   "last_checked": "2026-12-23T02:05:00+00:00",
+   "partial_done": false,
+   "fills": [],
+   "realized_pnl": 0.0,
+   "opened_et_date": "2026-12-22",
+   "broker": {
+    "qty": 0.000532,
+    "orders": [
+     "af7434cc-06a2-4425-a116-69000890cbac"
+    ],
+    "stop_leg": null,
+    "crypto_stop": null,
+    "style": "crypto",
+    "entry_sent": true
+   }
   }
  ],
  "wait_list": {
   "BNB-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $448.10",
-   "until": "2026-12-23T02:19:43+00:00"
+   "wait_for": "pullback toward $450.18",
+   "until": "2026-12-23T04:09:32+00:00"
   },
   "XRP-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $0.7548",
-   "until": "2026-12-23T02:19:43+00:00"
+   "wait_for": "a 5-minute close above $0.7722",
+   "until": "2026-12-23T04:09:32+00:00"
   },
   "BCH-USD": {
    "market": "crypto",
@@ -319,8 +352,8 @@
    "rvol": 2.1339623344216707
   },
   "XRP-USD": {
-   "at": "2026-12-23T00:19:43+00:00",
-   "rvol": 10.013451250415953
+   "at": "2026-12-23T02:09:32+00:00",
+   "rvol": 0.9217373741907252
   },
   "AVAX-USD": {
    "at": "2026-12-21T08:45:15+00:00",
@@ -331,8 +364,8 @@
    "rvol": 2.9443421938151384
   },
   "BTC-USD": {
-   "at": "2026-12-22T02:53:40+00:00",
-   "rvol": 2.5705974782102814
+   "at": "2026-12-23T02:09:32+00:00",
+   "rvol": 4.387506109317046
   },
   "ETH-USD": {
    "at": "2026-12-22T11:22:39+00:00",
@@ -355,8 +388,8 @@
    "rvol": 6.380981625368069
   },
   "BNB-USD": {
-   "at": "2026-12-23T00:19:43+00:00",
-   "rvol": 12.592492033863152
+   "at": "2026-12-23T02:09:32+00:00",
+   "rvol": 2.8015224803742766
   },
   "VSXY": {
    "at": "2026-12-03T15:48:26+00:00",
@@ -1911,12 +1944,36 @@
    "verdict": "WAIT",
    "price": 183.44000244140625,
    "side": "long"
+  },
+  {
+   "at": "2026-12-23T02:09:32+00:00",
+   "symbol": "BNB-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 450.17999267578125,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-23T02:09:32+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "BUY",
+   "price": 46817.51953125,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-23T02:09:32+00:00",
+   "symbol": "XRP-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 0.7627000212669373,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-23T00:19:43+00:00",
+  "last_post_at": "2026-12-23T02:09:32+00:00",
   "recap": "2026-12-21",
   "last_recap_at": "2026-12-21T21:37:57+00:00",
   "open_bell": "2026-12-22",

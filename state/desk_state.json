@@ -320,14 +320,79 @@
     "style": "crypto",
     "entry_sent": true
    }
+  },
+  {
+   "id": "USAR-202612231711",
+   "symbol": "USAR",
+   "market": "stocks",
+   "side": "long",
+   "entry_type": "limit",
+   "entry": 6.49,
+   "stop": 6.38,
+   "initial_stop": 6.38,
+   "t1": 6.67,
+   "t2": 6.84,
+   "qty": 3,
+   "initial_qty": 3,
+   "risk_per_unit": 0.11512090118809112,
+   "status": "pending",
+   "created_at": "2026-12-23T17:11:39+00:00",
+   "filled_at": null,
+   "last_checked": "2026-12-23T17:10:00+00:00",
+   "partial_done": false,
+   "fills": [],
+   "realized_pnl": 0.0,
+   "opened_et_date": "2026-12-23",
+   "broker": {
+    "qty": 3,
+    "orders": [
+     "81179c0c-41fc-45fa-a03c-c2e571616d24",
+     "9bace8d8-b178-4c68-9aee-3d5eaf9f0813"
+    ],
+    "stop_leg": "aae0ae1a-0188-4c67-9172-87100901b2d0",
+    "crypto_stop": null,
+    "style": "bracket",
+    "entry_sent": true
+   }
+  },
+  {
+   "id": "MP-202612231711",
+   "symbol": "MP",
+   "market": "stocks",
+   "side": "long",
+   "entry_type": "limit",
+   "entry": 43.88,
+   "stop": 43.45,
+   "initial_stop": 43.45,
+   "t1": 44.53,
+   "t2": 45.18,
+   "qty": 0.565975,
+   "initial_qty": 0.565975,
+   "risk_per_unit": 0.4324836080949407,
+   "status": "pending",
+   "created_at": "2026-12-23T17:11:39+00:00",
+   "filled_at": null,
+   "last_checked": "2026-12-23T17:10:00+00:00",
+   "partial_done": false,
+   "fills": [],
+   "realized_pnl": 0.0,
+   "opened_et_date": "2026-12-23",
+   "broker": {
+    "qty": 0.565975,
+    "orders": [],
+    "stop_leg": null,
+    "crypto_stop": null,
+    "style": "fractional",
+    "entry_sent": false
+   }
   }
  ],
  "wait_list": {
-  "SOL-USD": {
+  "BTC-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $58.98",
-   "until": "2026-12-23T11:49:28+00:00"
+   "wait_for": "pullback toward $46,810.94",
+   "until": "2026-12-23T19:11:39+00:00"
   }
  },
  "last_analyzed": {
@@ -352,8 +417,8 @@
    "rvol": 2.9443421938151384
   },
   "BTC-USD": {
-   "at": "2026-12-23T02:09:32+00:00",
-   "rvol": 4.387506109317046
+   "at": "2026-12-23T17:11:39+00:00",
+   "rvol": 2.471316555194017
   },
   "ETH-USD": {
    "at": "2026-12-22T11:22:39+00:00",
@@ -512,8 +577,8 @@
    "rvol": 5.134215119904932
   },
   "MP": {
-   "at": "2026-12-22T19:52:45+00:00",
-   "rvol": 11.618765816389104
+   "at": "2026-12-23T17:11:39+00:00",
+   "rvol": 3.356323523593165
   },
   "LITE": {
    "at": "2026-12-22T19:11:14+00:00",
@@ -522,6 +587,14 @@
   "AMD": {
    "at": "2026-12-22T19:52:45+00:00",
    "rvol": 1.5689779317081325
+  },
+  "USAR": {
+   "at": "2026-12-23T17:11:39+00:00",
+   "rvol": 3.9472016796251324
+  },
+  "ALM": {
+   "at": "2026-12-23T17:11:39+00:00",
+   "rvol": 3.8973897177098555
   }
  },
  "calls": [
@@ -1964,15 +2037,47 @@
    "verdict": "WAIT",
    "price": 58.97999954223633,
    "side": "long"
+  },
+  {
+   "at": "2026-12-23T17:11:39+00:00",
+   "symbol": "USAR",
+   "market": "stocks",
+   "verdict": "BUY",
+   "price": 6.679900169372559,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-23T17:11:39+00:00",
+   "symbol": "ALM",
+   "market": "stocks",
+   "verdict": "SKIP",
+   "price": 9.505000114440918,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-23T17:11:39+00:00",
+   "symbol": "MP",
+   "market": "stocks",
+   "verdict": "BUY",
+   "price": 44.689998626708984,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-23T17:11:39+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 46810.94140625,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-23T09:49:28+00:00",
+  "last_post_at": "2026-12-23T17:11:39+00:00",
   "recap": "2026-12-21",
   "last_recap_at": "2026-12-21T21:37:57+00:00",
-  "open_bell": "2026-12-22",
+  "open_bell": "2026-12-23",
   "stocks_regime": "neutral"
  }
 }

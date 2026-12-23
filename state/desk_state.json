@@ -335,10 +335,10 @@
    "qty": 3,
    "initial_qty": 3,
    "risk_per_unit": 0.11512090118809112,
-   "status": "pending",
+   "status": "cancelled",
    "created_at": "2026-12-23T17:11:39+00:00",
    "filled_at": null,
-   "last_checked": "2026-12-23T17:10:00+00:00",
+   "last_checked": "2026-12-23T19:30:00+00:00",
    "partial_done": false,
    "fills": [],
    "realized_pnl": 0.0,
@@ -369,10 +369,10 @@
    "qty": 0.565975,
    "initial_qty": 0.565975,
    "risk_per_unit": 0.4324836080949407,
-   "status": "pending",
+   "status": "cancelled",
    "created_at": "2026-12-23T17:11:39+00:00",
    "filled_at": null,
-   "last_checked": "2026-12-23T17:10:00+00:00",
+   "last_checked": "2026-12-23T19:30:00+00:00",
    "partial_done": false,
    "fills": [],
    "realized_pnl": 0.0,
@@ -388,11 +388,29 @@
   }
  ],
  "wait_list": {
-  "BTC-USD": {
+  "NVDA": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "pullback toward $137.05",
+   "until": "2026-12-23T20:32:10+00:00"
+  },
+  "SA": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "a 5-minute close above $24.39",
+   "until": "2026-12-23T20:32:10+00:00"
+  },
+  "AVAX-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $46,810.94",
-   "until": "2026-12-23T19:11:39+00:00"
+   "wait_for": "a 5-minute close above $5.77",
+   "until": "2026-12-23T21:32:10+00:00"
+  },
+  "XRP-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "a 5-minute close above $0.7736",
+   "until": "2026-12-23T21:32:10+00:00"
   }
  },
  "last_analyzed": {
@@ -405,20 +423,20 @@
    "rvol": 6.043068205937451
   },
   "XRP-USD": {
-   "at": "2026-12-23T02:09:32+00:00",
-   "rvol": 0.9217373741907252
+   "at": "2026-12-23T19:32:10+00:00",
+   "rvol": 3.0849102895056855
   },
   "AVAX-USD": {
-   "at": "2026-12-21T08:45:15+00:00",
-   "rvol": 4.554356138596388
+   "at": "2026-12-23T19:32:10+00:00",
+   "rvol": 3.54126308237019
   },
   "LINK-USD": {
    "at": "2026-12-19T01:11:45+00:00",
    "rvol": 2.9443421938151384
   },
   "BTC-USD": {
-   "at": "2026-12-23T17:11:39+00:00",
-   "rvol": 2.471316555194017
+   "at": "2026-12-23T19:32:10+00:00",
+   "rvol": 1.5856674420107255
   },
   "ETH-USD": {
    "at": "2026-12-22T11:22:39+00:00",
@@ -469,8 +487,8 @@
    "rvol": 2.9961987166931165
   },
   "NVDA": {
-   "at": "2026-12-17T18:18:59+00:00",
-   "rvol": 9.626839861583218
+   "at": "2026-12-23T19:32:10+00:00",
+   "rvol": 1.8280494643621343
   },
   "DOGE-USD": {
    "at": "2026-12-05T13:13:14+00:00",
@@ -489,8 +507,8 @@
    "rvol": 4.168891674327557
   },
   "SPCX": {
-   "at": "2026-12-22T19:11:14+00:00",
-   "rvol": 2.4478380751612403
+   "at": "2026-12-23T19:32:10+00:00",
+   "rvol": 2.1733063556769534
   },
   "COGT": {
    "at": "2026-12-08T20:17:24+00:00",
@@ -595,6 +613,10 @@
   "ALM": {
    "at": "2026-12-23T17:11:39+00:00",
    "rvol": 3.8973897177098555
+  },
+  "SA": {
+   "at": "2026-12-23T19:32:10+00:00",
+   "rvol": 7.33745144514985
   }
  },
  "calls": [
@@ -2069,12 +2091,60 @@
    "verdict": "WAIT",
    "price": 46810.94140625,
    "side": "long"
+  },
+  {
+   "at": "2026-12-23T19:32:10+00:00",
+   "symbol": "SPCX",
+   "market": "stocks",
+   "verdict": "SKIP",
+   "price": 156.16000366210938,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-23T19:32:10+00:00",
+   "symbol": "NVDA",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 138.72999572753906,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-23T19:32:10+00:00",
+   "symbol": "SA",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 24.15089988708496,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-23T19:32:10+00:00",
+   "symbol": "AVAX-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 5.747000217437744,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-23T19:32:10+00:00",
+   "symbol": "XRP-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 0.7713000178337097,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-23T19:32:10+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 47093.62890625,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-23T17:11:39+00:00",
+  "last_post_at": "2026-12-23T19:32:10+00:00",
   "recap": "2026-12-21",
   "last_recap_at": "2026-12-21T21:37:57+00:00",
   "open_bell": "2026-12-23",

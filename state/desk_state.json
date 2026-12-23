@@ -302,10 +302,10 @@
    "qty": 0.000532,
    "initial_qty": 0.000532,
    "risk_per_unit": 174.48075146742102,
-   "status": "pending",
+   "status": "cancelled",
    "created_at": "2026-12-23T02:09:32+00:00",
    "filled_at": null,
-   "last_checked": "2026-12-23T02:05:00+00:00",
+   "last_checked": "2026-12-23T09:45:00+00:00",
    "partial_done": false,
    "fills": [],
    "realized_pnl": 0.0,
@@ -323,23 +323,11 @@
   }
  ],
  "wait_list": {
-  "BNB-USD": {
+  "SOL-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $450.18",
-   "until": "2026-12-23T04:09:32+00:00"
-  },
-  "XRP-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "a 5-minute close above $0.7722",
-   "until": "2026-12-23T04:09:32+00:00"
-  },
-  "BCH-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $180.32",
-   "until": "2026-12-23T02:19:43+00:00"
+   "wait_for": "pullback toward $58.98",
+   "until": "2026-12-23T11:49:28+00:00"
   }
  },
  "last_analyzed": {
@@ -348,8 +336,8 @@
    "rvol": 6.441597330874201
   },
   "SOL-USD": {
-   "at": "2026-12-21T21:37:57+00:00",
-   "rvol": 2.1339623344216707
+   "at": "2026-12-23T09:49:28+00:00",
+   "rvol": 6.043068205937451
   },
   "XRP-USD": {
    "at": "2026-12-23T02:09:32+00:00",
@@ -1968,12 +1956,20 @@
    "verdict": "WAIT",
    "price": 0.7627000212669373,
    "side": "long"
+  },
+  {
+   "at": "2026-12-23T09:49:28+00:00",
+   "symbol": "SOL-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 58.97999954223633,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-23T02:09:32+00:00",
+  "last_post_at": "2026-12-23T09:49:28+00:00",
   "recap": "2026-12-21",
   "last_recap_at": "2026-12-21T21:37:57+00:00",
   "open_bell": "2026-12-22",

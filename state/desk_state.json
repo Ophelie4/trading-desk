@@ -387,32 +387,7 @@
    }
   }
  ],
- "wait_list": {
-  "NVDA": {
-   "market": "stocks",
-   "side": "long",
-   "wait_for": "pullback toward $137.05",
-   "until": "2026-12-23T20:32:10+00:00"
-  },
-  "SA": {
-   "market": "stocks",
-   "side": "long",
-   "wait_for": "a 5-minute close above $24.39",
-   "until": "2026-12-23T20:32:10+00:00"
-  },
-  "AVAX-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "a 5-minute close above $5.77",
-   "until": "2026-12-23T21:32:10+00:00"
-  },
-  "XRP-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "a 5-minute close above $0.7736",
-   "until": "2026-12-23T21:32:10+00:00"
-  }
- },
+ "wait_list": {},
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-23T00:19:43+00:00",
@@ -2143,8 +2118,8 @@
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
-  "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-23T19:32:10+00:00",
+  "crypto_regime": "neutral",
+  "last_post_at": "2026-12-23T23:50:07+00:00",
   "recap": "2026-12-21",
   "last_recap_at": "2026-12-21T21:37:57+00:00",
   "open_bell": "2026-12-23",

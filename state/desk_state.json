@@ -387,27 +387,46 @@
    }
   }
  ],
- "wait_list": {},
+ "wait_list": {
+  "XRP-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $0.7821",
+   "until": "2026-12-24T12:06:45+00:00"
+  },
+  "BCH-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $182.85",
+   "until": "2026-12-24T12:06:45+00:00"
+  },
+  "LINK-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $7.74",
+   "until": "2026-12-24T12:06:45+00:00"
+  }
+ },
  "last_analyzed": {
   "BCH-USD": {
-   "at": "2026-12-23T00:19:43+00:00",
-   "rvol": 6.441597330874201
+   "at": "2026-12-24T10:06:45+00:00",
+   "rvol": 5.188844993415679
   },
   "SOL-USD": {
    "at": "2026-12-23T09:49:28+00:00",
    "rvol": 6.043068205937451
   },
   "XRP-USD": {
-   "at": "2026-12-23T19:32:10+00:00",
-   "rvol": 3.0849102895056855
+   "at": "2026-12-24T10:06:45+00:00",
+   "rvol": 11.022456675945048
   },
   "AVAX-USD": {
    "at": "2026-12-23T19:32:10+00:00",
    "rvol": 3.54126308237019
   },
   "LINK-USD": {
-   "at": "2026-12-19T01:11:45+00:00",
-   "rvol": 2.9443421938151384
+   "at": "2026-12-24T10:06:45+00:00",
+   "rvol": 3.5225802943645266
   },
   "BTC-USD": {
    "at": "2026-12-23T19:32:10+00:00",
@@ -2114,12 +2133,36 @@
    "verdict": "SKIP",
    "price": 47093.62890625,
    "side": "long"
+  },
+  {
+   "at": "2026-12-24T10:06:45+00:00",
+   "symbol": "XRP-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 0.7889000177383423,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-24T10:06:45+00:00",
+   "symbol": "BCH-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 184.47999572753906,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-24T10:06:45+00:00",
+   "symbol": "LINK-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 7.900000095367432,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
-  "crypto_regime": "neutral",
-  "last_post_at": "2026-12-24T02:26:07+00:00",
+  "crypto_regime": "risk-on",
+  "last_post_at": "2026-12-24T10:06:45+00:00",
   "recap": "2026-12-21",
   "last_recap_at": "2026-12-21T21:37:57+00:00",
   "open_bell": "2026-12-23",

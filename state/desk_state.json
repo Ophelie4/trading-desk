@@ -385,32 +385,65 @@
     "style": "fractional",
     "entry_sent": false
    }
+  },
+  {
+   "id": "AGLT-202612241928",
+   "symbol": "AGLT",
+   "market": "stocks",
+   "side": "long",
+   "entry_type": "limit",
+   "entry": 17.57,
+   "stop": 17.33,
+   "initial_stop": 17.33,
+   "t1": 17.94,
+   "t2": 18.3,
+   "qty": 1,
+   "initial_qty": 1,
+   "risk_per_unit": 0.24322635409997764,
+   "status": "pending",
+   "created_at": "2026-12-24T19:28:39+00:00",
+   "filled_at": null,
+   "last_checked": "2026-12-24T17:55:00+00:00",
+   "partial_done": false,
+   "fills": [],
+   "realized_pnl": 0.0,
+   "opened_et_date": "2026-12-24",
+   "broker": {
+    "qty": 1,
+    "orders": [
+     "1bf469a1-8081-4988-b918-4b71c0328898"
+    ],
+    "stop_leg": "b4613312-7d88-4e8a-a91f-13a273588511",
+    "crypto_stop": null,
+    "style": "bracket",
+    "entry_sent": true
+   }
   }
  ],
  "wait_list": {
-  "GNRC": {
+  "USAR": {
    "market": "stocks",
    "side": "long",
-   "wait_for": "pullback toward $238.27",
-   "until": "2026-12-24T18:14:20+00:00"
+   "wait_for": "pullback toward $5.74",
+   "until": "2026-12-24T20:28:39+00:00"
   },
   "XRP-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $0.8023",
-   "until": "2026-12-24T19:14:20+00:00"
-  },
-  "BNB-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $464.73",
-   "until": "2026-12-24T19:14:20+00:00"
+   "wait_for": "a 5-minute close above $0.8093",
+   "until": "2026-12-24T21:28:39+00:00"
   },
   "BTC-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $48,335.30",
-   "until": "2026-12-24T19:14:20+00:00"
+   "wait_for": "a 5-minute close above $48,883.02",
+   "until": "2026-12-24T21:28:39+00:00"
+  },
+  "ETH-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $1,537.30",
+   "until": "2026-12-24T21:28:39+00:00"
   }
  },
  "last_analyzed": {
@@ -423,8 +456,8 @@
    "rvol": 6.043068205937451
   },
   "XRP-USD": {
-   "at": "2026-12-24T17:14:20+00:00",
-   "rvol": 5.796048260481335
+   "at": "2026-12-24T19:28:39+00:00",
+   "rvol": 3.166914438817077
   },
   "AVAX-USD": {
    "at": "2026-12-23T19:32:10+00:00",
@@ -435,12 +468,12 @@
    "rvol": 3.5225802943645266
   },
   "BTC-USD": {
-   "at": "2026-12-24T17:14:20+00:00",
-   "rvol": 2.714864914824658
+   "at": "2026-12-24T19:28:39+00:00",
+   "rvol": 3.257402628665602
   },
   "ETH-USD": {
-   "at": "2026-12-22T11:22:39+00:00",
-   "rvol": 2.063676341689728
+   "at": "2026-12-24T19:28:39+00:00",
+   "rvol": 3.6505239340981244
   },
   "LIND": {
    "at": "2026-11-30T15:13:54+00:00",
@@ -607,8 +640,8 @@
    "rvol": 1.5689779317081325
   },
   "USAR": {
-   "at": "2026-12-23T17:11:39+00:00",
-   "rvol": 3.9472016796251324
+   "at": "2026-12-24T19:28:39+00:00",
+   "rvol": 1.1854225387854271
   },
   "ALM": {
    "at": "2026-12-23T17:11:39+00:00",
@@ -619,8 +652,8 @@
    "rvol": 7.33745144514985
   },
   "AGLT": {
-   "at": "2026-12-24T17:14:20+00:00",
-   "rvol": 4.251507420220795
+   "at": "2026-12-24T19:28:39+00:00",
+   "rvol": 2.359019898959581
   },
   "GNRC": {
    "at": "2026-12-24T17:14:20+00:00",
@@ -629,6 +662,10 @@
   "HSAI": {
    "at": "2026-12-24T17:14:20+00:00",
    "rvol": 2.0239663020703222
+  },
+  "TSEM": {
+   "at": "2026-12-24T19:28:39+00:00",
+   "rvol": 0.7008705105932281
   }
  },
  "calls": [
@@ -2223,12 +2260,60 @@
    "verdict": "WAIT",
    "price": 49755.01953125,
    "side": "long"
+  },
+  {
+   "at": "2026-12-24T19:28:39+00:00",
+   "symbol": "AGLT",
+   "market": "stocks",
+   "verdict": "BUY",
+   "price": 17.834999084472656,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-24T19:28:39+00:00",
+   "symbol": "TSEM",
+   "market": "stocks",
+   "verdict": "SKIP",
+   "price": 133.15530395507812,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-24T19:28:39+00:00",
+   "symbol": "USAR",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 6.09499979019165,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-24T19:28:39+00:00",
+   "symbol": "XRP-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 0.7960000038146973,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-24T19:28:39+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 48429.0390625,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-24T19:28:39+00:00",
+   "symbol": "ETH-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 1537.300048828125,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-24T17:14:20+00:00",
+  "last_post_at": "2026-12-24T19:28:39+00:00",
   "recap": "2026-12-21",
   "last_recap_at": "2026-12-21T21:37:57+00:00",
   "open_bell": "2026-12-24",

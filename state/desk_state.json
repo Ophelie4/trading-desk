@@ -421,17 +421,23 @@
   }
  ],
  "wait_list": {
-  "BTC-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $48,822.04",
-   "until": "2026-12-25T04:26:24+00:00"
-  },
   "ETH-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $1,561.09",
-   "until": "2026-12-25T04:26:24+00:00"
+   "wait_for": "pullback toward $1,572.74",
+   "until": "2026-12-25T12:16:42+00:00"
+  },
+  "BTC-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $49,350.70",
+   "until": "2026-12-25T12:16:42+00:00"
+  },
+  "BNB-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $466.41",
+   "until": "2026-12-25T12:16:42+00:00"
   }
  },
  "last_analyzed": {
@@ -456,12 +462,12 @@
    "rvol": 3.5225802943645266
   },
   "BTC-USD": {
-   "at": "2026-12-25T02:26:24+00:00",
-   "rvol": 2.055353107000038
+   "at": "2026-12-25T10:16:42+00:00",
+   "rvol": 2.8238262775716807
   },
   "ETH-USD": {
-   "at": "2026-12-25T02:26:24+00:00",
-   "rvol": 2.317112474704762
+   "at": "2026-12-25T10:16:42+00:00",
+   "rvol": 4.491389984382198
   },
   "LIND": {
    "at": "2026-11-30T15:13:54+00:00",
@@ -480,8 +486,8 @@
    "rvol": 6.380981625368069
   },
   "BNB-USD": {
-   "at": "2026-12-24T23:42:53+00:00",
-   "rvol": 2.25260665664982
+   "at": "2026-12-25T10:16:42+00:00",
+   "rvol": 2.4105172436307605
   },
   "VSXY": {
    "at": "2026-12-03T15:48:26+00:00",
@@ -2336,12 +2342,36 @@
    "verdict": "WAIT",
    "price": 1568.8599853515625,
    "side": "long"
+  },
+  {
+   "at": "2026-12-25T10:16:42+00:00",
+   "symbol": "ETH-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 1595.9599609375,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-25T10:16:42+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 50330.0,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-25T10:16:42+00:00",
+   "symbol": "BNB-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 471.25,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-25T02:26:24+00:00",
+  "last_post_at": "2026-12-25T10:16:42+00:00",
   "recap": "2026-12-21",
   "last_recap_at": "2026-12-21T21:37:57+00:00",
   "open_bell": "2026-12-24",

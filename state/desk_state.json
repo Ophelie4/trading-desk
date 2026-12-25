@@ -421,23 +421,17 @@
   }
  ],
  "wait_list": {
-  "XRP-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $0.8038",
-   "until": "2026-12-25T01:42:53+00:00"
-  },
   "BTC-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $48,688.39",
-   "until": "2026-12-25T01:42:53+00:00"
+   "wait_for": "pullback toward $48,822.04",
+   "until": "2026-12-25T04:26:24+00:00"
   },
-  "BNB-USD": {
+  "ETH-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "a 5-minute close above $463.72",
-   "until": "2026-12-25T01:42:53+00:00"
+   "wait_for": "pullback toward $1,561.09",
+   "until": "2026-12-25T04:26:24+00:00"
   }
  },
  "last_analyzed": {
@@ -462,12 +456,12 @@
    "rvol": 3.5225802943645266
   },
   "BTC-USD": {
-   "at": "2026-12-24T23:42:53+00:00",
-   "rvol": 2.7269025177331794
+   "at": "2026-12-25T02:26:24+00:00",
+   "rvol": 2.055353107000038
   },
   "ETH-USD": {
-   "at": "2026-12-24T19:28:39+00:00",
-   "rvol": 3.6505239340981244
+   "at": "2026-12-25T02:26:24+00:00",
+   "rvol": 2.317112474704762
   },
   "LIND": {
    "at": "2026-11-30T15:13:54+00:00",
@@ -2326,12 +2320,28 @@
    "verdict": "WAIT",
    "price": 463.30999755859375,
    "side": "long"
+  },
+  {
+   "at": "2026-12-25T02:26:24+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 49470.3515625,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-25T02:26:24+00:00",
+   "symbol": "ETH-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 1568.8599853515625,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-24T23:42:53+00:00",
+  "last_post_at": "2026-12-25T02:26:24+00:00",
   "recap": "2026-12-21",
   "last_recap_at": "2026-12-21T21:37:57+00:00",
   "open_bell": "2026-12-24",

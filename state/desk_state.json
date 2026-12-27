@@ -424,18 +424,24 @@
   "BCH-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $186.32",
-   "until": "2026-12-27T18:01:28+00:00"
+   "wait_for": "pullback toward $187.20",
+   "until": "2026-12-27T20:27:35+00:00"
+  },
+  "SOL-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $60.43",
+   "until": "2026-12-27T20:27:35+00:00"
   }
  },
  "last_analyzed": {
   "BCH-USD": {
-   "at": "2026-12-27T16:01:28+00:00",
-   "rvol": 2.62175719301856
+   "at": "2026-12-27T18:27:35+00:00",
+   "rvol": 3.4086093595226017
   },
   "SOL-USD": {
-   "at": "2026-12-23T09:49:28+00:00",
-   "rvol": 6.043068205937451
+   "at": "2026-12-27T18:27:35+00:00",
+   "rvol": 2.373514476377848
   },
   "XRP-USD": {
    "at": "2026-12-24T23:42:53+00:00",
@@ -470,8 +476,8 @@
    "rvol": 17.954477528539332
   },
   "LTC-USD": {
-   "at": "2026-12-22T11:22:39+00:00",
-   "rvol": 6.380981625368069
+   "at": "2026-12-27T18:27:35+00:00",
+   "rvol": 2.0510051943055023
   },
   "BNB-USD": {
    "at": "2026-12-25T10:16:42+00:00",
@@ -2378,12 +2384,36 @@
    "verdict": "WAIT",
    "price": 187.92999267578125,
    "side": "long"
+  },
+  {
+   "at": "2026-12-27T18:27:35+00:00",
+   "symbol": "BCH-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 189.02000427246094,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-27T18:27:35+00:00",
+   "symbol": "SOL-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 61.060001373291016,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-27T18:27:35+00:00",
+   "symbol": "LTC-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 42.52199935913086,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "neutral",
-  "last_post_at": "2026-12-27T16:01:28+00:00",
+  "last_post_at": "2026-12-27T18:27:35+00:00",
   "recap": "2026-12-26",
   "last_recap_at": "2026-12-26T21:43:09+00:00",
   "open_bell": "2026-12-24",

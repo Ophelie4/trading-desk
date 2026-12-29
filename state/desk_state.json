@@ -420,7 +420,14 @@
    }
   }
  ],
- "wait_list": {},
+ "wait_list": {
+  "LINK-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $7.54",
+   "until": "2026-12-29T06:11:43+00:00"
+  }
+ },
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-27T18:27:35+00:00",
@@ -439,8 +446,8 @@
    "rvol": 2.886437248980975
   },
   "LINK-USD": {
-   "at": "2026-12-28T02:02:20+00:00",
-   "rvol": 2.1025746613788123
+   "at": "2026-12-29T04:11:43+00:00",
+   "rvol": 6.827801685219068
   },
   "BTC-USD": {
    "at": "2026-12-28T09:40:24+00:00",
@@ -2487,12 +2494,20 @@
    "verdict": "SKIP",
    "price": 5.565000057220459,
    "side": "short"
+  },
+  {
+   "at": "2026-12-29T04:11:43+00:00",
+   "symbol": "LINK-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 7.71999979019165,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "neutral",
-  "last_post_at": "2026-12-28T23:18:31+00:00",
+  "last_post_at": "2026-12-29T04:11:43+00:00",
   "recap": "2026-12-26",
   "last_recap_at": "2026-12-26T21:43:09+00:00",
   "open_bell": "2026-12-28",

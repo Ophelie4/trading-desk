@@ -420,14 +420,7 @@
    }
   }
  ],
- "wait_list": {
-  "LINK-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $7.54",
-   "until": "2026-12-29T06:11:43+00:00"
-  }
- },
+ "wait_list": {},
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-27T18:27:35+00:00",
@@ -438,16 +431,16 @@
    "rvol": 2.373514476377848
   },
   "XRP-USD": {
-   "at": "2026-12-24T23:42:53+00:00",
-   "rvol": 3.165665921829553
+   "at": "2026-12-29T13:26:49+00:00",
+   "rvol": 3.578532518141199
   },
   "AVAX-USD": {
    "at": "2026-12-28T20:44:33+00:00",
    "rvol": 2.886437248980975
   },
   "LINK-USD": {
-   "at": "2026-12-29T04:11:43+00:00",
-   "rvol": 6.827801685219068
+   "at": "2026-12-29T13:26:49+00:00",
+   "rvol": 3.4501016821322272
   },
   "BTC-USD": {
    "at": "2026-12-28T09:40:24+00:00",
@@ -2502,15 +2495,32 @@
    "verdict": "WAIT",
    "price": 7.71999979019165,
    "side": "long"
+  },
+  {
+   "at": "2026-12-29T13:26:49+00:00",
+   "symbol": "XRP-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 0.7526000142097473,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-29T13:26:49+00:00",
+   "symbol": "LINK-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 7.535999774932861,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "neutral",
-  "last_post_at": "2026-12-29T04:11:43+00:00",
+  "last_post_at": "2026-12-29T13:26:49+00:00",
   "recap": "2026-12-26",
   "last_recap_at": "2026-12-26T21:43:09+00:00",
   "open_bell": "2026-12-28",
-  "stocks_regime": "neutral"
+  "stocks_regime": "neutral",
+  "premarket": "2026-12-29"
  }
 }

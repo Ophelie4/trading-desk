@@ -420,7 +420,20 @@
    }
   }
  ],
- "wait_list": {},
+ "wait_list": {
+  "S": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "a 5-minute close above $41.23",
+   "until": "2026-12-30T19:23:47+00:00"
+  },
+  "AVPT": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "pullback toward $21.49",
+   "until": "2026-12-30T19:23:47+00:00"
+  }
+ },
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-30T02:37:34+00:00",
@@ -443,8 +456,8 @@
    "rvol": 3.640187129016074
   },
   "BTC-USD": {
-   "at": "2026-12-30T01:40:38+00:00",
-   "rvol": 2.7623631103087902
+   "at": "2026-12-30T18:23:47+00:00",
+   "rvol": 1.4019286330719298
   },
   "ETH-USD": {
    "at": "2026-12-30T02:37:34+00:00",
@@ -665,6 +678,18 @@
   "RDDT": {
    "at": "2026-12-29T20:42:49+00:00",
    "rvol": 4.0051394603264265
+  },
+  "ARM": {
+   "at": "2026-12-30T18:23:47+00:00",
+   "rvol": 2.4108401238798773
+  },
+  "S": {
+   "at": "2026-12-30T18:23:47+00:00",
+   "rvol": 11.224908475301982
+  },
+  "AVPT": {
+   "at": "2026-12-30T18:23:47+00:00",
+   "rvol": 5.228242076956296
   }
  },
  "calls": [
@@ -2603,15 +2628,47 @@
    "verdict": "SKIP",
    "price": 1539.260009765625,
    "side": "short"
+  },
+  {
+   "at": "2026-12-30T18:23:47+00:00",
+   "symbol": "ARM",
+   "market": "stocks",
+   "verdict": "SKIP",
+   "price": 174.91000366210938,
+   "side": "short"
+  },
+  {
+   "at": "2026-12-30T18:23:47+00:00",
+   "symbol": "S",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 40.5369987487793,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-30T18:23:47+00:00",
+   "symbol": "AVPT",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 22.479999542236328,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-30T18:23:47+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 48355.828125,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "neutral",
-  "last_post_at": "2026-12-30T10:33:57+00:00",
+  "last_post_at": "2026-12-30T18:23:47+00:00",
   "recap": "2026-12-26",
   "last_recap_at": "2026-12-26T21:43:09+00:00",
-  "open_bell": "2026-12-29",
+  "open_bell": "2026-12-30",
   "stocks_regime": "neutral",
   "premarket": "2026-12-29"
  }

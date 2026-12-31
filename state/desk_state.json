@@ -418,20 +418,47 @@
     "style": "bracket",
     "entry_sent": true
    }
+  },
+  {
+   "id": "HBM-202612311837",
+   "symbol": "HBM",
+   "market": "stocks",
+   "side": "long",
+   "entry_type": "market",
+   "entry": 20.4,
+   "stop": 20.28,
+   "initial_stop": 20.28,
+   "t1": 20.57,
+   "t2": 20.74,
+   "qty": 0.61636,
+   "initial_qty": 0.61636,
+   "risk_per_unit": 0.11397198610070092,
+   "status": "open",
+   "created_at": "2026-12-31T18:37:19+00:00",
+   "filled_at": "2026-12-31T18:37:19+00:00",
+   "last_checked": "2026-12-31T18:35:00+00:00",
+   "partial_done": false,
+   "fills": [],
+   "realized_pnl": 0.0,
+   "opened_et_date": "2026-12-31",
+   "broker": {
+    "qty": 0.61636,
+    "orders": [
+     "33b21173-9e69-44ef-bac6-216863f31b5b"
+    ],
+    "stop_leg": null,
+    "crypto_stop": "e6be1549-48b7-4e47-af65-756397ccf077",
+    "style": "fractional",
+    "entry_sent": true
+   }
   }
  ],
  "wait_list": {
-  "ETH-USD": {
-   "market": "crypto",
+  "FCX": {
+   "market": "stocks",
    "side": "long",
-   "wait_for": "pullback toward $1,620.40",
-   "until": "2026-12-31T12:35:49+00:00"
-  },
-  "BNB-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $467.96",
-   "until": "2026-12-31T12:35:49+00:00"
+   "wait_for": "a 5-minute close above $56.64",
+   "until": "2026-12-31T19:37:19+00:00"
   }
  },
  "last_analyzed": {
@@ -694,6 +721,18 @@
   "ELVN": {
    "at": "2026-12-30T20:10:05+00:00",
    "rvol": 4.190698769971521
+  },
+  "FCX": {
+   "at": "2026-12-31T18:37:19+00:00",
+   "rvol": 8.437936454904452
+  },
+  "HBM": {
+   "at": "2026-12-31T18:37:19+00:00",
+   "rvol": 5.4380455580011
+  },
+  "UAL": {
+   "at": "2026-12-31T18:37:19+00:00",
+   "rvol": 1.7050292158972546
   }
  },
  "calls": [
@@ -2752,15 +2791,39 @@
    "verdict": "WAIT",
    "price": 472.3399963378906,
    "side": "long"
+  },
+  {
+   "at": "2026-12-31T18:37:19+00:00",
+   "symbol": "FCX",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 56.51499938964844,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-31T18:37:19+00:00",
+   "symbol": "HBM",
+   "market": "stocks",
+   "verdict": "BUY",
+   "price": 20.395000457763672,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-31T18:37:19+00:00",
+   "symbol": "UAL",
+   "market": "stocks",
+   "verdict": "SKIP",
+   "price": 104.86000061035156,
+   "side": "short"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
-  "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-31T10:35:49+00:00",
+  "crypto_regime": "neutral",
+  "last_post_at": "2026-12-31T18:37:19+00:00",
   "recap": "2026-12-26",
   "last_recap_at": "2026-12-26T21:43:09+00:00",
-  "open_bell": "2026-12-30",
+  "open_bell": "2026-12-31",
   "stocks_regime": "risk-off",
   "premarket": "2026-12-29"
  }

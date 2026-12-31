@@ -424,26 +424,26 @@
   "BCH-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $185.30",
-   "until": "2026-12-31T03:06:07+00:00"
+   "wait_for": "pullback toward $186.04",
+   "until": "2026-12-31T04:29:31+00:00"
   },
   "AVAX-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $5.63",
-   "until": "2026-12-31T03:06:07+00:00"
+   "wait_for": "pullback toward $5.66",
+   "until": "2026-12-31T04:29:31+00:00"
   },
   "BNB-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $463.52",
-   "until": "2026-12-31T03:06:07+00:00"
+   "wait_for": "pullback toward $464.59",
+   "until": "2026-12-31T04:29:31+00:00"
   }
  },
  "last_analyzed": {
   "BCH-USD": {
-   "at": "2026-12-31T01:06:07+00:00",
-   "rvol": 12.119899065567953
+   "at": "2026-12-31T02:29:31+00:00",
+   "rvol": 3.9634793601219522
   },
   "SOL-USD": {
    "at": "2026-12-27T18:27:35+00:00",
@@ -454,8 +454,8 @@
    "rvol": 3.578532518141199
   },
   "AVAX-USD": {
-   "at": "2026-12-31T01:06:07+00:00",
-   "rvol": 15.559130494411301
+   "at": "2026-12-31T02:29:31+00:00",
+   "rvol": 4.6002899821893655
   },
   "LINK-USD": {
    "at": "2026-12-29T20:42:49+00:00",
@@ -486,8 +486,8 @@
    "rvol": 2.981946829554594
   },
   "BNB-USD": {
-   "at": "2026-12-31T01:06:07+00:00",
-   "rvol": 18.133077664147027
+   "at": "2026-12-31T02:29:31+00:00",
+   "rvol": 4.9183578780953034
   },
   "VSXY": {
    "at": "2026-12-03T15:48:26+00:00",
@@ -2718,12 +2718,36 @@
    "verdict": "WAIT",
    "price": 473.0899963378906,
    "side": "long"
+  },
+  {
+   "at": "2026-12-31T02:29:31+00:00",
+   "symbol": "BCH-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 189.5,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-31T02:29:31+00:00",
+   "symbol": "AVAX-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 5.755000114440918,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-31T02:29:31+00:00",
+   "symbol": "BNB-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 471.3900146484375,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-31T01:06:07+00:00",
+  "last_post_at": "2026-12-31T02:29:31+00:00",
   "recap": "2026-12-26",
   "last_recap_at": "2026-12-26T21:43:09+00:00",
   "open_bell": "2026-12-30",

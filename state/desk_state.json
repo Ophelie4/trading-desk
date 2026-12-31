@@ -430,16 +430,23 @@
    "initial_stop": 20.28,
    "t1": 20.57,
    "t2": 20.74,
-   "qty": 0.61636,
+   "qty": 0.0,
    "initial_qty": 0.61636,
    "risk_per_unit": 0.11397198610070092,
-   "status": "open",
+   "status": "closed",
    "created_at": "2026-12-31T18:37:19+00:00",
    "filled_at": "2026-12-31T18:37:19+00:00",
-   "last_checked": "2026-12-31T18:35:00+00:00",
+   "last_checked": "2026-12-31T19:00:00+00:00",
    "partial_done": false,
-   "fills": [],
-   "realized_pnl": 0.0,
+   "fills": [
+    {
+     "price": 20.28,
+     "qty": 0.61636,
+     "why": "stopped out",
+     "at": "2026-12-31T20:28:52+00:00"
+    }
+   ],
+   "realized_pnl": -0.07396319999999842,
    "opened_et_date": "2026-12-31",
    "broker": {
     "qty": 0.61636,
@@ -450,15 +457,63 @@
     "crypto_stop": "e6be1549-48b7-4e47-af65-756397ccf077",
     "style": "fractional",
     "entry_sent": true
+   },
+   "closed_at": "2026-12-31T20:28:52+00:00",
+   "closed_et_date": "2026-12-31",
+   "r_multiple": -1.052890311957628
+  },
+  {
+   "id": "FCX-202612312028",
+   "symbol": "FCX",
+   "market": "stocks",
+   "side": "long",
+   "entry_type": "market",
+   "entry": 56.73,
+   "stop": 56.58,
+   "initial_stop": 56.58,
+   "t1": 56.95,
+   "t2": 57.17,
+   "qty": 0.443195,
+   "initial_qty": 0.443195,
+   "risk_per_unit": 0.1470596274721523,
+   "status": "open",
+   "created_at": "2026-12-31T20:28:52+00:00",
+   "filled_at": "2026-12-31T20:28:52+00:00",
+   "last_checked": "2026-12-31T20:25:00+00:00",
+   "partial_done": false,
+   "fills": [],
+   "realized_pnl": 0.0,
+   "opened_et_date": "2026-12-31",
+   "broker": {
+    "qty": 0.443195,
+    "orders": [
+     "978e4e0d-0d94-4478-a80d-322ded61dcbd"
+    ],
+    "stop_leg": null,
+    "crypto_stop": "a816232e-2302-400f-8d3a-fa59c0bf6350",
+    "style": "fractional",
+    "entry_sent": true
    }
   }
  ],
  "wait_list": {
-  "FCX": {
+  "HBM": {
    "market": "stocks",
    "side": "long",
-   "wait_for": "a 5-minute close above $56.64",
-   "until": "2026-12-31T19:37:19+00:00"
+   "wait_for": "pullback toward $20.33",
+   "until": "2026-12-31T21:28:52+00:00"
+  },
+  "SLS": {
+   "market": "stocks",
+   "side": "long",
+   "wait_for": "pullback toward $9.96",
+   "until": "2026-12-31T21:28:52+00:00"
+  },
+  "ETH-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $1,586.52",
+   "until": "2026-12-31T22:28:52+00:00"
   }
  },
  "last_analyzed": {
@@ -487,8 +542,8 @@
    "rvol": 1.4019286330719298
   },
   "ETH-USD": {
-   "at": "2026-12-31T10:35:49+00:00",
-   "rvol": 3.901453645935442
+   "at": "2026-12-31T20:28:52+00:00",
+   "rvol": 2.435854791223287
   },
   "LIND": {
    "at": "2026-11-30T15:13:54+00:00",
@@ -723,16 +778,20 @@
    "rvol": 4.190698769971521
   },
   "FCX": {
-   "at": "2026-12-31T18:37:19+00:00",
-   "rvol": 8.437936454904452
+   "at": "2026-12-31T20:28:52+00:00",
+   "rvol": 7.124718675288611
   },
   "HBM": {
-   "at": "2026-12-31T18:37:19+00:00",
-   "rvol": 5.4380455580011
+   "at": "2026-12-31T20:28:52+00:00",
+   "rvol": 4.701981723149111
   },
   "UAL": {
    "at": "2026-12-31T18:37:19+00:00",
    "rvol": 1.7050292158972546
+  },
+  "SLS": {
+   "at": "2026-12-31T20:28:52+00:00",
+   "rvol": 1.3878000513715423
   }
  },
  "calls": [
@@ -2815,16 +2874,48 @@
    "verdict": "SKIP",
    "price": 104.86000061035156,
    "side": "short"
+  },
+  {
+   "at": "2026-12-31T20:28:52+00:00",
+   "symbol": "FCX",
+   "market": "stocks",
+   "verdict": "BUY",
+   "price": 56.72999954223633,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-31T20:28:52+00:00",
+   "symbol": "HBM",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 20.475000381469727,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-31T20:28:52+00:00",
+   "symbol": "SLS",
+   "market": "stocks",
+   "verdict": "WAIT",
+   "price": 10.402999877929688,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-31T20:28:52+00:00",
+   "symbol": "ETH-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 1586.52001953125,
+   "side": "long"
   }
  ],
- "realized_total": -1.1642552399999955,
+ "realized_total": -1.2382184399999938,
  "flags": {
   "crypto_regime": "neutral",
-  "last_post_at": "2026-12-31T18:37:19+00:00",
+  "last_post_at": "2026-12-31T20:28:52+00:00",
   "recap": "2026-12-26",
   "last_recap_at": "2026-12-26T21:43:09+00:00",
   "open_bell": "2026-12-31",
-  "stocks_regime": "risk-off",
+  "stocks_regime": "neutral",
   "premarket": "2026-12-29"
  }
 }

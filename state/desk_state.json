@@ -421,23 +421,29 @@
   }
  ],
  "wait_list": {
-  "S": {
-   "market": "stocks",
+  "BCH-USD": {
+   "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $39.18",
-   "until": "2026-12-30T21:10:05+00:00"
+   "wait_for": "pullback toward $185.30",
+   "until": "2026-12-31T03:06:07+00:00"
   },
-  "AVPT": {
-   "market": "stocks",
+  "AVAX-USD": {
+   "market": "crypto",
    "side": "long",
-   "wait_for": "a 5-minute close above $22.17",
-   "until": "2026-12-30T21:10:05+00:00"
+   "wait_for": "pullback toward $5.63",
+   "until": "2026-12-31T03:06:07+00:00"
+  },
+  "BNB-USD": {
+   "market": "crypto",
+   "side": "long",
+   "wait_for": "pullback toward $463.52",
+   "until": "2026-12-31T03:06:07+00:00"
   }
  },
  "last_analyzed": {
   "BCH-USD": {
-   "at": "2026-12-30T02:37:34+00:00",
-   "rvol": 1.433215145319496
+   "at": "2026-12-31T01:06:07+00:00",
+   "rvol": 12.119899065567953
   },
   "SOL-USD": {
    "at": "2026-12-27T18:27:35+00:00",
@@ -448,8 +454,8 @@
    "rvol": 3.578532518141199
   },
   "AVAX-USD": {
-   "at": "2026-12-28T20:44:33+00:00",
-   "rvol": 2.886437248980975
+   "at": "2026-12-31T01:06:07+00:00",
+   "rvol": 15.559130494411301
   },
   "LINK-USD": {
    "at": "2026-12-29T20:42:49+00:00",
@@ -480,8 +486,8 @@
    "rvol": 2.981946829554594
   },
   "BNB-USD": {
-   "at": "2026-12-30T02:37:34+00:00",
-   "rvol": 2.1333919325965547
+   "at": "2026-12-31T01:06:07+00:00",
+   "rvol": 18.133077664147027
   },
   "VSXY": {
    "at": "2026-12-03T15:48:26+00:00",
@@ -2688,12 +2694,36 @@
    "verdict": "SKIP",
    "price": 44.540000915527344,
    "side": "short"
+  },
+  {
+   "at": "2026-12-31T01:06:07+00:00",
+   "symbol": "BCH-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 191.88999938964844,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-31T01:06:07+00:00",
+   "symbol": "AVAX-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 5.809000015258789,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-31T01:06:07+00:00",
+   "symbol": "BNB-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 473.0899963378906,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
-  "crypto_regime": "neutral",
-  "last_post_at": "2026-12-30T20:10:05+00:00",
+  "crypto_regime": "risk-on",
+  "last_post_at": "2026-12-31T01:06:07+00:00",
   "recap": "2026-12-26",
   "last_recap_at": "2026-12-26T21:43:09+00:00",
   "open_bell": "2026-12-30",

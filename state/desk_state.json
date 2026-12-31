@@ -421,23 +421,17 @@
   }
  ],
  "wait_list": {
-  "BCH-USD": {
+  "ETH-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $186.04",
-   "until": "2026-12-31T04:29:31+00:00"
-  },
-  "AVAX-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $5.66",
-   "until": "2026-12-31T04:29:31+00:00"
+   "wait_for": "pullback toward $1,620.40",
+   "until": "2026-12-31T12:35:49+00:00"
   },
   "BNB-USD": {
    "market": "crypto",
    "side": "long",
-   "wait_for": "pullback toward $464.59",
-   "until": "2026-12-31T04:29:31+00:00"
+   "wait_for": "pullback toward $467.96",
+   "until": "2026-12-31T12:35:49+00:00"
   }
  },
  "last_analyzed": {
@@ -466,8 +460,8 @@
    "rvol": 1.4019286330719298
   },
   "ETH-USD": {
-   "at": "2026-12-30T02:37:34+00:00",
-   "rvol": 2.7573959557490193
+   "at": "2026-12-31T10:35:49+00:00",
+   "rvol": 3.901453645935442
   },
   "LIND": {
    "at": "2026-11-30T15:13:54+00:00",
@@ -486,8 +480,8 @@
    "rvol": 2.981946829554594
   },
   "BNB-USD": {
-   "at": "2026-12-31T02:29:31+00:00",
-   "rvol": 4.9183578780953034
+   "at": "2026-12-31T10:35:49+00:00",
+   "rvol": 2.2852357940343277
   },
   "VSXY": {
    "at": "2026-12-03T15:48:26+00:00",
@@ -2742,12 +2736,28 @@
    "verdict": "WAIT",
    "price": 471.3900146484375,
    "side": "long"
+  },
+  {
+   "at": "2026-12-31T10:35:49+00:00",
+   "symbol": "ETH-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 1629.9000244140625,
+   "side": "long"
+  },
+  {
+   "at": "2026-12-31T10:35:49+00:00",
+   "symbol": "BNB-USD",
+   "market": "crypto",
+   "verdict": "WAIT",
+   "price": 472.3399963378906,
+   "side": "long"
   }
  ],
  "realized_total": -1.1642552399999955,
  "flags": {
   "crypto_regime": "risk-on",
-  "last_post_at": "2026-12-31T02:29:31+00:00",
+  "last_post_at": "2026-12-31T10:35:49+00:00",
   "recap": "2026-12-26",
   "last_recap_at": "2026-12-26T21:43:09+00:00",
   "open_bell": "2026-12-30",

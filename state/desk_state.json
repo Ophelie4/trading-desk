@@ -473,16 +473,23 @@
    "initial_stop": 56.58,
    "t1": 56.95,
    "t2": 57.17,
-   "qty": 0.443195,
+   "qty": 0.0,
    "initial_qty": 0.443195,
    "risk_per_unit": 0.1470596274721523,
-   "status": "open",
+   "status": "closed",
    "created_at": "2026-12-31T20:28:52+00:00",
    "filled_at": "2026-12-31T20:28:52+00:00",
-   "last_checked": "2026-12-31T20:25:00+00:00",
+   "last_checked": "2026-12-31T20:45:00+00:00",
    "partial_done": false,
-   "fills": [],
-   "realized_pnl": 0.0,
+   "fills": [
+    {
+     "price": 56.58,
+     "qty": 0.443195,
+     "why": "stopped out",
+     "at": "2027-01-01T01:35:27+00:00"
+    }
+   ],
+   "realized_pnl": -0.06647924999999937,
    "opened_et_date": "2026-12-31",
    "broker": {
     "qty": 0.443195,
@@ -493,29 +500,13 @@
     "crypto_stop": "a816232e-2302-400f-8d3a-fa59c0bf6350",
     "style": "fractional",
     "entry_sent": true
-   }
+   },
+   "closed_at": "2027-01-01T01:35:27+00:00",
+   "closed_et_date": "2026-12-31",
+   "r_multiple": -1.0199944238836254
   }
  ],
- "wait_list": {
-  "HBM": {
-   "market": "stocks",
-   "side": "long",
-   "wait_for": "pullback toward $20.33",
-   "until": "2026-12-31T21:28:52+00:00"
-  },
-  "SLS": {
-   "market": "stocks",
-   "side": "long",
-   "wait_for": "pullback toward $9.96",
-   "until": "2026-12-31T21:28:52+00:00"
-  },
-  "ETH-USD": {
-   "market": "crypto",
-   "side": "long",
-   "wait_for": "pullback toward $1,586.52",
-   "until": "2026-12-31T22:28:52+00:00"
-  }
- },
+ "wait_list": {},
  "last_analyzed": {
   "BCH-USD": {
    "at": "2026-12-31T02:29:31+00:00",
@@ -538,8 +529,8 @@
    "rvol": 3.640187129016074
   },
   "BTC-USD": {
-   "at": "2026-12-30T18:23:47+00:00",
-   "rvol": 1.4019286330719298
+   "at": "2027-01-01T01:35:27+00:00",
+   "rvol": 2.728487391525097
   },
   "ETH-USD": {
    "at": "2026-12-31T20:28:52+00:00",
@@ -2906,12 +2897,20 @@
    "verdict": "WAIT",
    "price": 1586.52001953125,
    "side": "long"
+  },
+  {
+   "at": "2027-01-01T01:35:27+00:00",
+   "symbol": "BTC-USD",
+   "market": "crypto",
+   "verdict": "SKIP",
+   "price": 49151.26171875,
+   "side": "short"
   }
  ],
- "realized_total": -1.2382184399999938,
+ "realized_total": -1.3046976899999931,
  "flags": {
-  "crypto_regime": "neutral",
-  "last_post_at": "2026-12-31T20:28:52+00:00",
+  "crypto_regime": "risk-off",
+  "last_post_at": "2027-01-01T01:35:27+00:00",
   "recap": "2026-12-26",
   "last_recap_at": "2026-12-26T21:43:09+00:00",
   "open_bell": "2026-12-31",
